@@ -66,7 +66,7 @@
   }
 
   @media (min-width: 720px) {
-    .fm-shell { margin: 24px auto; border-radius: 28px; overflow: hidden; }
+    .fm-shell { margin: 24px auto; border-radius: 28px; overflow: clip; }
   }
 
   /* top bar */
@@ -207,12 +207,15 @@
   .search-ico {
     position: absolute;
     left: 14px;
-    font-size: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
     color: var(--muted);
     pointer-events: none;
     line-height: 1;
-    transform: translateY(-1px);
   }
+
+  .search-ico svg { width: 17px; height: 17px; display: block; }
 
   #q {
     width: 100%;
@@ -562,7 +565,7 @@
 
   <div class="controls">
     <div class="search-wrap">
-      <span class="search-ico" aria-hidden="true">⌕</span>
+      <span class="search-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 L21 21"/></svg></span>
       <input id="q" type="search" placeholder="상호명·동네·메모 검색" autocomplete="off" enterkeyhint="search" aria-label="맛집 검색">
       <button id="qClear" class="q-clear" type="button" aria-label="검색어 지우기" hidden>✕</button>
     </div>
