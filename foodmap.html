@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="description" content="김승현 ♥ 조민주 결혼식(2027.07.17) 광주 찐맛집 지도 — 카카오맵 '맛집' 폴더에서 광주 5개 구 + 담양·근교 124곳.">
+<link rel="canonical" href="https://seunghyunkimlg.github.io/wedding-invite/foodmap.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="김승현 ♥ 조민주 결혼합니다">
+<meta property="og:title" content="광주 찐맛집 지도 · 김승현 ♥ 조민주">
+<meta property="og:description" content="승현의 카카오맵 '맛집' 폴더에서 광주 5개 구 + 담양·근교만 추린 124곳.">
+<meta property="og:url" content="https://seunghyunkimlg.github.io/wedding-invite/foodmap.html">
+<meta property="og:image" content="https://seunghyunkimlg.github.io/wedding-invite/assets/couple-hero.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>광주 찐맛집 지도 · 김승현 ♥ 조민주</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Gowun+Batang:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23F8F5EF'/%3E%3Ctext x='16' y='22' font-size='16' text-anchor='middle' fill='%235E7054'%3E%F0%9F%8D%B4%3C/text%3E%3C/svg%3E">
+
+<style>
+  :root {
+    --paper: #F8F5EF;
+    --hero-bg: #F6F3EC;
+    --card: #FFFFFF;
+    --ink: #2A2522;
+    --muted: #7A6F66;
+    --line: #E6DDD2;
+    --wine: #6B2737;
+    --wine-soft: #F3E9EC;
+    --sage: #5E7054;
+    --sage-soft: #ECF1E8;
+    --gold: #B08D57;
+    --shadow: 0 10px 30px rgba(42, 37, 34, 0.06);
+    --serif: 'Gowun Batang', 'Noto Serif KR', 'Nanum Myeongjo', Georgia, serif;
+    --display: 'Cormorant Garamond', 'Gowun Batang', Georgia, serif;
+    --sans: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
+  }
+
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    background: #EFEAE1;
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 15px;
+    line-height: 1.65;
+    letter-spacing: -0.005em;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  .fm-shell {
+    max-width: 520px;
+    margin: 0 auto;
+    background: var(--paper);
+    min-height: 100vh;
+    box-shadow: 0 0 50px rgba(42, 37, 34, 0.09);
+    overflow-x: clip;
+    padding-bottom: 60px;
+  }
+
+  @media (min-width: 720px) {
+    .fm-shell { margin: 24px auto; border-radius: 28px; overflow: hidden; }
+  }
+
+  /* top bar */
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    background: rgba(248, 245, 239, 0.96);
+    border-bottom: 1px solid var(--line);
+    padding: 10px 16px;
+    padding-top: calc(10px + env(safe-area-inset-top));
+  }
+
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+    color: var(--wine);
+    font-size: 13.5px;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    padding: 6px 2px;
+  }
+
+  .back .arr { font-family: var(--sans); font-size: 15px; }
+
+  .topbar .names {
+    font-family: var(--serif);
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--sage);
+    letter-spacing: 0.06em;
+    white-space: nowrap;
+  }
+
+  /* hero */
+  .fm-hero {
+    text-align: center;
+    padding: 34px 24px 24px;
+    background: var(--hero-bg);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .sec-kicker {
+    font-family: var(--display);
+    font-style: italic;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    color: var(--gold);
+    margin-bottom: 4px;
+  }
+
+  .fm-title {
+    font-family: var(--serif);
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--ink);
+    letter-spacing: 0.04em;
+    margin: 0 0 8px;
+    line-height: 1.35;
+  }
+
+  .fm-title .cnt {
+    font-family: var(--display);
+    font-size: 32px;
+    font-weight: 600;
+    color: var(--wine);
+    letter-spacing: 0;
+  }
+
+  .fm-sub {
+    font-size: 12.8px;
+    color: var(--muted);
+    margin: 0 auto 14px;
+    max-width: 320px;
+    word-break: keep-all;
+  }
+
+  .fm-sub strong { color: var(--sage); font-weight: 600; }
+
+  .kakao-folder {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--sage);
+    text-decoration: none;
+    border: 1px solid #CFDAC7;
+    background: var(--sage-soft);
+    padding: 7px 14px;
+    border-radius: 999px;
+  }
+
+  .kakao-folder:active { transform: scale(0.98); }
+
+  .area-pills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+    margin-top: 14px;
+  }
+
+  .area-pills span {
+    font-size: 11.5px;
+    color: var(--muted);
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 4px 10px;
+  }
+
+  .area-pills b { color: var(--sage); font-weight: 600; margin-left: 4px; }
+
+  /* controls */
+  .controls {
+    position: sticky;
+    top: 49px;
+    z-index: 30;
+    background: var(--paper);
+    padding: 14px 16px 10px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .search-wrap {
+    position: relative;
+    display: flex;
+    align-items: center;
+  }
+
+  .search-ico {
+    position: absolute;
+    left: 14px;
+    font-size: 16px;
+    color: var(--muted);
+    pointer-events: none;
+    line-height: 1;
+    transform: translateY(-1px);
+  }
+
+  #q {
+    width: 100%;
+    height: 46px;
+    padding: 0 42px 0 40px;
+    border-radius: 14px;
+    border: 1px solid var(--line);
+    background: var(--card);
+    color: var(--ink);
+    font-size: 14.5px;
+    font-family: inherit;
+    outline: none;
+    appearance: none;
+    -webkit-appearance: none;
+  }
+
+  #q::placeholder { color: #A79C92; }
+  #q:focus { border-color: var(--sage); box-shadow: 0 0 0 3px rgba(94, 112, 84, 0.14); }
+
+  #q::-webkit-search-cancel-button { display: none; }
+
+  .q-clear {
+    position: absolute;
+    right: 8px;
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    border: none;
+    background: var(--paper);
+    color: var(--muted);
+    font-size: 13px;
+    cursor: pointer;
+  }
+
+  .chip-row {
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+    padding: 12px 0 2px;
+    margin: 0 -16px;
+    padding-left: 16px;
+    padding-right: 16px;
+    scrollbar-width: none;
+  }
+
+  .chip-row::-webkit-scrollbar { display: none; }
+
+  .chip {
+    flex-shrink: 0;
+    min-height: 36px;
+    padding: 0 13px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: var(--card);
+    color: var(--muted);
+    font-size: 12.8px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .chip .c {
+    font-family: var(--display);
+    font-size: 13px;
+    font-weight: 600;
+    opacity: 0.75;
+  }
+
+  .chip.active {
+    background: var(--sage);
+    color: #FFFFFF;
+    border-color: var(--sage);
+  }
+
+  .chip.active .c { opacity: 0.9; }
+
+  .tool-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  .memo-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 36px;
+    padding: 0 12px;
+    border-radius: 999px;
+    border: 1px dashed #C8A2AC;
+    background: var(--card);
+    color: var(--wine);
+    font-size: 12.5px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+  }
+
+  .memo-toggle .c {
+    background: var(--wine-soft);
+    border-radius: 999px;
+    padding: 1px 7px;
+    font-size: 11.5px;
+  }
+
+  .memo-toggle[aria-pressed="true"] {
+    background: var(--wine);
+    border-style: solid;
+    border-color: var(--wine);
+    color: #FFFFFF;
+  }
+
+  .memo-toggle[aria-pressed="true"] .c { background: rgba(255,255,255,0.22); color: #FFFFFF; }
+
+  .result-info {
+    font-size: 12px;
+    color: var(--muted);
+    text-align: right;
+    line-height: 1.4;
+  }
+
+  .result-info b { color: var(--ink); font-weight: 600; }
+
+  /* list */
+  .list-wrap { padding: 14px 16px 8px; }
+
+  .spot-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 14px 15px 13px;
+    scroll-margin-top: 220px;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  .card.flash {
+    border-color: var(--wine);
+    box-shadow: 0 8px 22px rgba(107, 39, 55, 0.14);
+  }
+
+  .card-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .nm {
+    font-family: var(--serif);
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    color: var(--ink);
+    margin: 0;
+    line-height: 1.4;
+    word-break: keep-all;
+  }
+
+  .badge {
+    flex-shrink: 0;
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--sage);
+    background: var(--sage-soft);
+    border-radius: 999px;
+    padding: 3px 9px;
+    line-height: 1.5;
+    white-space: nowrap;
+    margin-top: 2px;
+  }
+
+  .addr {
+    font-size: 12.8px;
+    color: var(--muted);
+    margin: 6px 0 0;
+    line-height: 1.55;
+    word-break: keep-all;
+  }
+
+  .hood {
+    color: var(--sage);
+    font-weight: 600;
+  }
+
+  .memo {
+    display: inline-flex;
+    align-items: flex-start;
+    gap: 7px;
+    margin: 9px 0 0;
+    background: var(--wine-soft);
+    border-radius: 10px;
+    padding: 6px 10px 6px 8px;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--wine);
+    line-height: 1.5;
+    word-break: keep-all;
+    max-width: 100%;
+  }
+
+  .memo .k {
+    flex-shrink: 0;
+    font-size: 10.5px;
+    font-weight: 600;
+    color: #9A6470;
+    letter-spacing: 0.02em;
+    padding: 2px 7px;
+    border: 1px solid #E2C5CC;
+    border-radius: 999px;
+    background: rgba(255,255,255,0.55);
+    line-height: 1.5;
+    margin-top: 1px;
+  }
+
+  .acts {
+    display: flex;
+    gap: 7px;
+    margin-top: 11px;
+  }
+
+  .mini {
+    flex: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 38px;
+    border-radius: 10px;
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    text-decoration: none;
+    border: 1px solid var(--line);
+    background: var(--paper);
+    color: var(--ink);
+  }
+
+  .mini.kakao {
+    background: #FAE100;
+    border-color: #F0D400;
+    color: #3B1E1E;
+  }
+
+  .mini.naver {
+    background: #FFFFFF;
+    border-color: #D8E3D4;
+    color: #3C6F3B;
+  }
+
+  .mini:active { transform: scale(0.98); }
+
+  .more-wrap { padding: 16px 16px 8px; text-align: center; }
+
+  .more-btn {
+    width: 100%;
+    min-height: 50px;
+    border-radius: 14px;
+    border: 1px solid #CFDAC7;
+    background: var(--card);
+    color: var(--sage);
+    font-size: 14px;
+    font-weight: 700;
+    font-family: inherit;
+    letter-spacing: 0.01em;
+    cursor: pointer;
+  }
+
+  .more-btn:active { transform: scale(0.99); }
+
+  .more-btn .rest {
+    font-family: var(--display);
+    font-size: 16px;
+    font-weight: 600;
+    margin-left: 3px;
+  }
+
+  .empty {
+    text-align: center;
+    padding: 42px 20px 30px;
+    color: var(--muted);
+    font-size: 13.5px;
+  }
+
+  .empty strong {
+    display: block;
+    font-family: var(--serif);
+    font-size: 16px;
+    color: var(--ink);
+    margin-bottom: 6px;
+  }
+
+  /* footer */
+  .fm-foot {
+    margin: 20px 16px 0;
+    padding: 20px 16px 8px;
+    border-top: 1px solid var(--line);
+    text-align: center;
+  }
+
+  .fm-foot .kakao-folder { margin-bottom: 14px; }
+
+  .fm-foot .back-line {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--wine);
+    text-decoration: none;
+    margin: 4px 0 12px;
+  }
+
+  .fm-foot .src {
+    font-size: 11.5px;
+    color: var(--muted);
+    line-height: 1.7;
+    margin: 0;
+  }
+</style>
+</head>
+<body>
+<div class="fm-shell">
+
+  <header class="topbar">
+    <a class="back" href="index.html"><span class="arr">←</span> 청첩장으로 돌아가기</a>
+    <span class="names">승현 ♥ 민주</span>
+  </header>
+
+  <div class="fm-hero">
+    <div class="sec-kicker">Gwangju Food Map</div>
+    <h1 class="fm-title">광주 찐맛집 <span class="cnt">0</span>곳</h1>
+    <p class="fm-sub">승현의 카카오맵 <strong>맛집</strong> 폴더에서<br>광주 5개 구 + 담양·근교만 골라 담았어요</p>
+    <a class="kakao-folder" href="https://kko.to/vYngRodVkV" target="_blank" rel="noopener">카카오맵 ‘맛집’ 그룹 열기 ↗</a>
+    <div class="area-pills" id="areaPills"></div>
+  </div>
+
+  <div class="controls">
+    <div class="search-wrap">
+      <span class="search-ico" aria-hidden="true">⌕</span>
+      <input id="q" type="search" placeholder="상호명·동네·메모 검색" autocomplete="off" enterkeyhint="search" aria-label="맛집 검색">
+      <button id="qClear" class="q-clear" type="button" aria-label="검색어 지우기" hidden>✕</button>
+    </div>
+    <div class="chip-row" id="chips" role="tablist" aria-label="지역 필터"></div>
+    <div class="tool-row">
+      <button id="memoToggle" class="memo-toggle" type="button" aria-pressed="false">메모 있는 찐픽만 <span class="c" id="memoCount">0</span></button>
+      <span class="result-info" id="resultInfo"></span>
+    </div>
+  </div>
+
+  <div class="list-wrap">
+    <ul class="spot-list" id="list"></ul>
+    <div class="empty" id="empty" hidden><strong>검색 결과가 없어요</strong>다른 동네 이름이나 상호명으로 검색해 보세요.</div>
+  </div>
+
+  <div class="more-wrap" id="moreWrap" hidden>
+    <button class="more-btn" id="moreBtn" type="button">더보기 <span class="rest" id="moreRest"></span></button>
+  </div>
+
+  <div class="fm-foot">
+    <a class="kakao-folder" href="https://kko.to/vYngRodVkV" target="_blank" rel="noopener">카카오맵 ‘맛집’ 그룹 열기 ↗</a>
+    <a class="back-line" href="index.html">← 청첩장으로 돌아가기</a>
+    <p class="src">
+      출처 · 승현의 카카오맵 즐겨찾기 ‘맛집’ 폴더(공개, 659곳) 중 광주·담양 124곳<br>
+      정리 2026.12.29 · 메모는 카카오맵에 적어 둔 원문 그대로
+    </p>
+  </div>
+</div>
+
+<script id="spots-data" type="application/json">{"source":"카카오맵 즐겨찾기 '맛집' 폴더 (공개)","sourceUrl":"https://kko.to/vYngRodVkV","folderId":"2448087","scannedAt":"2026-12-29","totalFolderItems":659,"totalScannedPages":7,"totalSpots":124,"memoCount":9,"areas":["상무·서구","용봉·운암·북구","동명·충장·동구","수완·광산","남구","담양·근교"],"areaCounts":{"상무·서구":19,"용봉·운암·북구":46,"동명·충장·동구":18,"수완·광산":17,"남구":5,"담양·근교":19},"spots":[{"id":"1220688126","name":"숯과닭발 본점","area":"상무·서구","district":"광주 서구","neighborhood":"쌍촌동","address":"광주 서구 상일로64번길 20 (쌍촌동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EC%88%AF%EA%B3%BC%EB%8B%AD%EB%B0%9C%20%EB%B3%B8%EC%A0%90","naverUrl":"https://map.naver.com/p/search/%EC%88%AF%EA%B3%BC%EB%8B%AD%EB%B0%9C%20%EB%B3%B8%EC%A0%90"},{"id":"1220687188","name":"정성참치\u0026초밥","area":"상무·서구","district":"광주 서구","neighborhood":"쌍촌동","address":"광주 서구 계수로73번길 9-1 1층 (쌍촌동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EC%A0%95%EC%84%B1%EC%B0%B8%EC%B9%98%26%EC%B4%88%EB%B0%A5","naverUrl":"https://map.naver.com/p/search/%EC%A0%95%EC%84%B1%EC%B0%B8%EC%B9%98%26%EC%B4%88%EB%B0%A5"},{"id":"1220686659","name":"보배반점 광주상무점","area":"상무·서구","district":"광주 서구","neighborhood":"치평동","address":"광주 서구 치평로 80 상무골든타운 110호 (치평동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%B3%B4%EB%B0%B0%EB%B0%98%EC%A0%90%20%EA%B4%91%EC%A3%BC%EC%83%81%EB%AC%B4%EC%A0%90","naverUrl":"https://map.naver.com/p/search/%EB%B3%B4%EB%B0%B0%EB%B0%98%EC%A0%90%20%EA%B4%91%EC%A3%BC%EC%83%81%EB%AC%B4%EC%A0%90"},{"id":"1217623613","name":"노포집연탄구이","area":"상무·서구","district":"광주 서구","neighborhood":"치평동","address":"광주 서구 시청서편로12번길 14 1층 (치평동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%85%B8%ED%8F%AC%EC%A7%91%EC%97%B0%ED%83%84%EA%B5%AC%EC%9D%B4","naverUrl":"https://map.naver.com/p/search/%EB%85%B8%ED%8F%AC%EC%A7%91%EC%97%B0%ED%83%84%EA%B5%AC%EC%9D%B4"},{"id":"1217544911","name":"맥문동","area":"상무·서구","district":"광주 서구","neighborhood":"마륵동","address":"광주 서구 마륵로 24 1-2층 (마륵동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%A7%A5%EB%AC%B8%EB%8F%99","naverUrl":"https://map.naver.com/p/search/%EB%A7%A5%EB%AC%B8%EB%8F%99"},{"id":"1217059096","name":"한우촌","area":"상무·서구","district":"광주 서구","neighborhood":"쌍촌동","address":"광주 서구 운천로162번길 10 1층 (쌍촌동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%ED%95%9C%EC%9A%B0%EC%B4%8C","naverUrl":"https://map.naver.com/p/search/%ED%95%9C%EC%9A%B0%EC%B4%8C"},{"id":"1200063055","name":"김서방국밥","area":"상무·서구","district":"광주 서구","neighborhood":"화정동","address":"광주 서구 화정로260번길 11-2 1층 (화정동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EA%B9%80%EC%84%9C%EB%B0%A9%EA%B5%AD%EB%B0%A5","naverUrl":"https://map.naver.com/p/search/%EA%B9%80%EC%84%9C%EB%B0%A9%EA%B5%AD%EB%B0%A5"},{"id":"1200060909","name":"무뜨","area":"상무·서구","district":"광주 서구","neighborhood":"매월동","address":"광주 서구 회재로 733 (매월동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%AC%B4%EB%9C%A8%20%EB%A7%A4%EC%9B%94%EB%8F%99","naverUrl":"https://map.naver.com/p/search/%EB%AC%B4%EB%9C%A8%20%EB%A7%A4%EC%9B%94%EB%8F%99"},{"id":"1179832539","name":"더문","area":"상무·서구","district":"광주 서구","neighborhood":"치평동","address":"광주 서구 마륵복개로 147 아트빌 1층 101~102호 (치평동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%8D%94%EB%AC%B8%20%EC%B9%98%ED%8F%89%EB%8F%99","naverUrl":"https://map.naver.com/p/search/%EB%8D%94%EB%AC%B8%20%EC%B9%98%ED%8F%89%EB%8F%99"},{"id":"1179831568","name":"리미니 이마트광주점","area":"상무·서구","district":"광주 서구","neighborhood":"화정동","address":"광주 서구 죽봉대로 61 2층 (화정동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%A6%AC%EB%AF%B8%EB%8B%88%20%EC%9D%B4%EB%A7%88%ED%8A%B8%EA%B4%91%EC%A3%BC%EC%A0%90","naverUrl":"https://map.naver.com/p/search/%EB%A6%AC%EB%AF%B8%EB%8B%88%20%EC%9D%B4%EB%A7%88%ED%8A%B8%EA%B4%91%EC%A3%BC%EC%A0%90"},{"id":"1176734366","name":"평화수짬뽕","area":"상무·서구","district":"광주 서구","neighborhood":"화정동","address":"광주 서구 화정로153번길 9-1 1층 (화정동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%ED%8F%89%ED%99%94%EC%88%98%EC%A7%AC%EB%BD%95","naverUrl":"https://map.naver.com/p/search/%ED%8F%89%ED%99%94%EC%88%98%EC%A7%AC%EB%BD%95"},{"id":"1170867402","name":"화정미식","area":"상무·서구","district":"광주 서구","neighborhood":"화정동","address":"광주 서구 군분로245번길 1 1층 (화정동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%ED%99%94%EC%A0%95%EB%AF%B8%EC%8B%9D","naverUrl":"https://map.naver.com/p/search/%ED%99%94%EC%A0%95%EB%AF%B8%EC%8B%9D"},{"id":"1131232413","name":"백두산","area":"상무·서구","district":"광주 서구","neighborhood":"쌍촌동","address":"광주 서구 내방로209번길 10 1층 (쌍촌동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%B0%B1%EB%91%90%EC%82%B0","naverUrl":"https://map.naver.com/p/search/%EB%B0%B1%EB%91%90%EC%82%B0"},{"id":"1152663164","name":"항아리찜","area":"상무·서구","district":"광주 서구","neighborhood":"쌍촌동","address":"광주 서구 상무오월로 45 1층 (쌍촌동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%ED%95%AD%EC%95%84%EB%A6%AC%EC%B0%9C","naverUrl":"https://map.naver.com/p/search/%ED%95%AD%EC%95%84%EB%A6%AC%EC%B0%9C"},{"id":"1152663167","name":"대궁","area":"상무·서구","district":"광주 서구","neighborhood":"화정동","address":"광주 서구 내방로 344-1 1층 (화정동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%8C%80%EA%B6%81%20%ED%99%94%EC%A0%95%EB%8F%99","naverUrl":"https://map.naver.com/p/search/%EB%8C%80%EA%B6%81%20%ED%99%94%EC%A0%95%EB%8F%99"},{"id":"1152663180","name":"샤브20 광주상무점","area":"상무·서구","district":"광주 서구","neighborhood":"마륵동","address":"광주 서구 마륵복개로 78-36 1층 (마륵동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EC%83%A4%EB%B8%8C20%20%EA%B4%91%EC%A3%BC%EC%83%81%EB%AC%B4%EC%A0%90","naverUrl":"https://map.naver.com/p/search/%EC%83%A4%EB%B8%8C20%20%EA%B4%91%EC%A3%BC%EC%83%81%EB%AC%B4%EC%A0%90"},{"id":"1152663186","name":"오마카세오사이초밥 광주상무점","area":"상무·서구","district":"광주 서구","neighborhood":"마륵동","address":"광주 서구 마륵복개로 91 DY빌딩 A동 1층 103호 (마륵동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EC%98%A4%EB%A7%88%EC%B9%B4%EC%84%B8%EC%98%A4%EC%82%AC%EC%9D%B4%EC%B4%88%EB%B0%A5%20%EA%B4%91%EC%A3%BC%EC%83%81%EB%AC%B4%EC%A0%90","naverUrl":"https://map.naver.com/p/search/%EC%98%A4%EB%A7%88%EC%B9%B4%EC%84%B8%EC%98%A4%EC%82%AC%EC%9D%B4%EC%B4%88%EB%B0%A5%20%EA%B4%91%EC%A3%BC%EC%83%81%EB%AC%B4%EC%A0%90"},{"id":"1152663190","name":"그럴만두 본점","area":"상무·서구","district":"광주 서구","neighborhood":"쌍촌동","address":"광주 서구 내방로 250 1층 (쌍촌동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EA%B7%B8%EB%9F%B4%EB%A7%8C%EB%91%90%20%EB%B3%B8%EC%A0%90","naverUrl":"https://map.naver.com/p/search/%EA%B7%B8%EB%9F%B4%EB%A7%8C%EB%91%90%20%EB%B3%B8%EC%A0%90"},{"id":"906282375","name":"수일통닭","area":"상무·서구","district":"광주 서구","neighborhood":"양동","address":"광주 서구 천변좌로262번길 1-1 1층 (양동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EC%88%98%EC%9D%BC%ED%86%B5%EB%8B%AD","naverUrl":"https://map.naver.com/p/search/%EC%88%98%EC%9D%BC%ED%86%B5%EB%8B%AD"},{"id":"1224418386","name":"홍스시 운암점","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"운암동","address":"광주 북구 대자로 75-1 1층 (운암동)","memo":"오래걸림 맛집","searchUrl":"https://map.kakao.com/link/search/%ED%99%8D%EC%8A%A4%EC%8B%9C%20%EC%9A%B4%EC%95%94%EC%A0%90","naverUrl":"https://map.naver.com/p/search/%ED%99%8D%EC%8A%A4%EC%8B%9C%20%EC%9A%B4%EC%95%94%EC%A0%90"},{"id":"1168952413","name":"다다 전대점","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"중흥동","address":"광주 북구 서방로9번길 12 (중흥동)","memo":"세트 c 크런치맛보기","searchUrl":"https://map.kakao.com/link/search/%EB%8B%A4%EB%8B%A4%20%EC%A0%84%EB%8C%80%EC%A0%90","naverUrl":"https://map.naver.com/p/search/%EB%8B%A4%EB%8B%A4%20%EC%A0%84%EB%8C%80%EC%A0%90"},{"id":"1152663160","name":"영발원","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"임동","address":"광주 북구 서림로 141 1층 (임동)","memo":"짬뽕","searchUrl":"https://map.kakao.com/link/search/%EC%98%81%EB%B0%9C%EC%9B%90","naverUrl":"https://map.naver.com/p/search/%EC%98%81%EB%B0%9C%EC%9B%90"},{"id":"597804901","name":"기밀","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"문흥동","address":"광주 북구 우치로100번길 84 1층 101호 (문흥동)","memo":"찐맛집","searchUrl":"https://map.kakao.com/link/search/%EA%B8%B0%EB%B0%80%20%EB%AC%B8%ED%9D%A5%EB%8F%99","naverUrl":"https://map.naver.com/p/search/%EA%B8%B0%EB%B0%80%20%EB%AC%B8%ED%9D%A5%EB%8F%99"},{"id":"1229653837","name":"별빛스푼샐러드 전남대점","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"중흥동","address":"광주 북구 호동로 28 2층 (중흥동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%B3%84%EB%B9%9B%EC%8A%A4%ED%91%BC%EC%83%90%EB%9F%AC%EB%93%9C%20%EC%A0%84%EB%82%A8%EB%8C%80%EC%A0%90","naverUrl":"https://map.naver.com/p/search/%EB%B3%84%EB%B9%9B%EC%8A%A4%ED%91%BC%EC%83%90%EB%9F%AC%EB%93%9C%20%EC%A0%84%EB%82%A8%EB%8C%80%EC%A0%90"},{"id":"1220689901","name":"쎄쎄니","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"용봉동","address":"광주 북구 저불로31번길 6 1층 (용봉동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EC%8E%84%EC%8E%84%EB%8B%88","naverUrl":"https://map.naver.com/p/search/%EC%8E%84%EC%8E%84%EB%8B%88"},{"id":"1220688839","name":"돈까스만드는남자 비엔날레본점","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"용봉동","address":"광주 북구 비엔날레로 134 용산빌딩 3층 (용봉동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%8F%88%EA%B9%8C%EC%8A%A4%EB%A7%8C%EB%93%9C%EB%8A%94%EB%82%A8%EC%9E%90%20%EB%B9%84%EC%97%94%EB%82%A0%EB%A0%88%EB%B3%B8%EC%A0%90","naverUrl":"https://map.naver.com/p/search/%EB%8F%88%EA%B9%8C%EC%8A%A4%EB%A7%8C%EB%93%9C%EB%8A%94%EB%82%A8%EC%9E%90%20%EB%B9%84%EC%97%94%EB%82%A0%EB%A0%88%EB%B3%B8%EC%A0%90"},{"id":"1220688712","name":"제주도세기마을","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"용봉동","address":"광주 북구 저불로69번길 29 1층 (용봉동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EC%A0%9C%EC%A3%BC%EB%8F%84%EC%84%B8%EA%B8%B0%EB%A7%88%EC%9D%84","naverUrl":"https://map.naver.com/p/search/%EC%A0%9C%EC%A3%BC%EB%8F%84%EC%84%B8%EA%B8%B0%EB%A7%88%EC%9D%84"},{"id":"1220644035","name":"육풍 용봉점","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"용봉동","address":"광주 북구 저불로 48 1층 (용봉동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EC%9C%A1%ED%92%8D%20%EC%9A%A9%EB%B4%89%EC%A0%90","naverUrl":"https://map.naver.com/p/search/%EC%9C%A1%ED%92%8D%20%EC%9A%A9%EB%B4%89%EC%A0%90"},{"id":"1188563317","name":"라즈인도요리 전대후문","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"용봉동","address":"광주 북구 호동로 9-7 (용봉동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%9D%BC%EC%A6%88%EC%9D%B8%EB%8F%84%EC%9A%94%EB%A6%AC%20%EC%A0%84%EB%8C%80%ED%9B%84%EB%AC%B8","naverUrl":"https://map.naver.com/p/search/%EB%9D%BC%EC%A6%88%EC%9D%B8%EB%8F%84%EC%9A%94%EB%A6%AC%20%EC%A0%84%EB%8C%80%ED%9B%84%EB%AC%B8"},{"id":"1180017464","name":"머시기쪽갈비생족발구이","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"용봉동","address":"광주 북구 설죽로217번길 4 1층 (용봉동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%A8%B8%EC%8B%9C%EA%B8%B0%EC%AA%BD%EA%B0%88%EB%B9%84%EC%83%9D%EC%A1%B1%EB%B0%9C%EA%B5%AC%EC%9D%B4","naverUrl":"https://map.naver.com/p/search/%EB%A8%B8%EC%8B%9C%EA%B8%B0%EC%AA%BD%EA%B0%88%EB%B9%84%EC%83%9D%EC%A1%B1%EB%B0%9C%EA%B5%AC%EC%9D%B4"},{"id":"1179828520","name":"진우한우곱창","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"용봉동","address":"광주 북구 운용로95번길 9-13 1층 (용봉동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EC%A7%84%EC%9A%B0%ED%95%9C%EC%9A%B0%EA%B3%B1%EC%B0%BD","naverUrl":"https://map.naver.com/p/search/%EC%A7%84%EC%9A%B0%ED%95%9C%EC%9A%B0%EA%B3%B1%EC%B0%BD"},{"id":"1179826970","name":"김동현의용곱창","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"용봉동","address":"광주 북구 우치로110번길 31 (용봉동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EA%B9%80%EB%8F%99%ED%98%84%EC%9D%98%EC%9A%A9%EA%B3%B1%EC%B0%BD","naverUrl":"https://map.naver.com/p/search/%EA%B9%80%EB%8F%99%ED%98%84%EC%9D%98%EC%9A%A9%EA%B3%B1%EC%B0%BD"},{"id":"1179826653","name":"알랭","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"용봉동","address":"광주 북구 호동로 3-6 2층 (용봉동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EC%95%8C%EB%9E%AD%20%EC%9A%A9%EB%B4%89%EB%8F%99","naverUrl":"https://map.naver.com/p/search/%EC%95%8C%EB%9E%AD%20%EC%9A%A9%EB%B4%89%EB%8F%99"},{"id":"1176732556","name":"설화원","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"운암동","address":"광주 북구 서암대로 2 1층 (운암동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EC%84%A4%ED%99%94%EC%9B%90","naverUrl":"https://map.naver.com/p/search/%EC%84%A4%ED%99%94%EC%9B%90"},{"id":"1176732204","name":"돈까스만드는남자 운암직영점","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"운암동","address":"광주 북구 북문대로 88 운암자이포레나 입구쪽으로 진입 후, 우측 건물 2층 (운암동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%8F%88%EA%B9%8C%EC%8A%A4%EB%A7%8C%EB%93%9C%EB%8A%94%EB%82%A8%EC%9E%90%20%EC%9A%B4%EC%95%94%EC%A7%81%EC%98%81%EC%A0%90","naverUrl":"https://map.naver.com/p/search/%EB%8F%88%EA%B9%8C%EC%8A%A4%EB%A7%8C%EB%93%9C%EB%8A%94%EB%82%A8%EC%9E%90%20%EC%9A%B4%EC%95%94%EC%A7%81%EC%98%81%EC%A0%90"},{"id":"1170247623","name":"니꾸소","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"용봉동","address":"광주 북구 용봉택지로 54 1층 (용봉동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%8B%88%EA%BE%B8%EC%86%8C","naverUrl":"https://map.naver.com/p/search/%EB%8B%88%EA%BE%B8%EC%86%8C"},{"id":"1169613568","name":"효자동솥뚜껑 전남대후문점","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"용봉동","address":"광주 북구 우치로100번길 38 1층 (용봉동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%ED%9A%A8%EC%9E%90%EB%8F%99%EC%86%A5%EB%9A%9C%EA%BB%91%20%EC%A0%84%EB%82%A8%EB%8C%80%ED%9B%84%EB%AC%B8%EC%A0%90","naverUrl":"https://map.naver.com/p/search/%ED%9A%A8%EC%9E%90%EB%8F%99%EC%86%A5%EB%9A%9C%EA%BB%91%20%EC%A0%84%EB%82%A8%EB%8C%80%ED%9B%84%EB%AC%B8%EC%A0%90"},{"id":"1168971952","name":"숯불먹은쭈꾸미","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"신안동","address":"광주 북구 서양로 33 1층 (신안동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EC%88%AF%EB%B6%88%EB%A8%B9%EC%9D%80%EC%AD%88%EA%BE%B8%EB%AF%B8","naverUrl":"https://map.naver.com/p/search/%EC%88%AF%EB%B6%88%EB%A8%B9%EC%9D%80%EC%AD%88%EA%BE%B8%EB%AF%B8"},{"id":"1168967893","name":"한양소갈비","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"우산동","address":"광주 북구 와우로 20-7 1층 (우산동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%ED%95%9C%EC%96%91%EC%86%8C%EA%B0%88%EB%B9%84","naverUrl":"https://map.naver.com/p/search/%ED%95%9C%EC%96%91%EC%86%8C%EA%B0%88%EB%B9%84"},{"id":"1168947206","name":"파머스포케 광주용봉동점","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"용봉동","address":"광주 북구 용봉택지로 46 (용봉동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%ED%8C%8C%EB%A8%B8%EC%8A%A4%ED%8F%AC%EC%BC%80%20%EA%B4%91%EC%A3%BC%EC%9A%A9%EB%B4%89%EB%8F%99%EC%A0%90","naverUrl":"https://map.naver.com/p/search/%ED%8C%8C%EB%A8%B8%EC%8A%A4%ED%8F%AC%EC%BC%80%20%EA%B4%91%EC%A3%BC%EC%9A%A9%EB%B4%89%EB%8F%99%EC%A0%90"},{"id":"1168942894","name":"월","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"신안동","address":"광주 북구 서양로 12 1층 (신안동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EC%9B%94%20%EC%8B%A0%EC%95%88%EB%8F%99","naverUrl":"https://map.naver.com/p/search/%EC%9B%94%20%EC%8B%A0%EC%95%88%EB%8F%99"},{"id":"1168043184","name":"산카쿠 광주본점","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"중흥동","address":"광주 북구 용봉로138번길 24 1층 (중흥동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EC%82%B0%EC%B9%B4%EC%BF%A0%20%EA%B4%91%EC%A3%BC%EB%B3%B8%EC%A0%90","naverUrl":"https://map.naver.com/p/search/%EC%82%B0%EC%B9%B4%EC%BF%A0%20%EA%B4%91%EC%A3%BC%EB%B3%B8%EC%A0%90"},{"id":"1167277243","name":"도스마스 전남대점","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"용봉동","address":"광주 북구 설죽로214번길 94 1-2층 (용봉동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%8F%84%EC%8A%A4%EB%A7%88%EC%8A%A4%20%EC%A0%84%EB%82%A8%EB%8C%80%EC%A0%90","naverUrl":"https://map.naver.com/p/search/%EB%8F%84%EC%8A%A4%EB%A7%88%EC%8A%A4%20%EC%A0%84%EB%82%A8%EB%8C%80%EC%A0%90"},{"id":"1166840358","name":"50년전통국밥","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"중흥동","address":"광주 북구 우치로 54 (중흥동)","memo":"","searchUrl":"https://map.kakao.com/link/search/50%EB%85%84%EC%A0%84%ED%86%B5%EA%B5%AD%EB%B0%A5","naverUrl":"https://map.naver.com/p/search/50%EB%85%84%EC%A0%84%ED%86%B5%EA%B5%AD%EB%B0%A5"},{"id":"1166839940","name":"팔레트","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"중흥동","address":"광주 북구 우치로 56 1층 (중흥동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%ED%8C%94%EB%A0%88%ED%8A%B8","naverUrl":"https://map.naver.com/p/search/%ED%8C%94%EB%A0%88%ED%8A%B8"},{"id":"1166838023","name":"타이하나","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"용봉동","address":"광주 북구 운용로95번길 9 1층 (용봉동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%ED%83%80%EC%9D%B4%ED%95%98%EB%82%98","naverUrl":"https://map.naver.com/p/search/%ED%83%80%EC%9D%B4%ED%95%98%EB%82%98"},{"id":"1156081752","name":"이대포땔나무집","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"신안동","address":"광주 북구 중흥로 37 (신안동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EC%9D%B4%EB%8C%80%ED%8F%AC%EB%95%94%EB%82%98%EB%AC%B4%EC%A7%91","naverUrl":"https://map.naver.com/p/search/%EC%9D%B4%EB%8C%80%ED%8F%AC%EB%95%94%EB%82%98%EB%AC%B4%EC%A7%91"},{"id":"1156081635","name":"오돌뼈와막창골","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"운암동","address":"광주 북구 운용로 11 1층 (운암동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EC%98%A4%EB%8F%8C%EB%BC%88%EC%99%80%EB%A7%89%EC%B0%BD%EA%B3%A8","naverUrl":"https://map.naver.com/p/search/%EC%98%A4%EB%8F%8C%EB%BC%88%EC%99%80%EB%A7%89%EC%B0%BD%EA%B3%A8"},{"id":"1156081526","name":"25시참숯구이","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"양산동","address":"광주 북구 연양로105번길 7 1층 (양산동)","memo":"","searchUrl":"https://map.kakao.com/link/search/25%EC%8B%9C%EC%B0%B8%EC%88%AF%EA%B5%AC%EC%9D%B4","naverUrl":"https://map.naver.com/p/search/25%EC%8B%9C%EC%B0%B8%EC%88%AF%EA%B5%AC%EC%9D%B4"},{"id":"1139688685","name":"남도향토음식박물관","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"삼각동","address":"광주 북구 설죽로 477 (삼각동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%82%A8%EB%8F%84%ED%96%A5%ED%86%A0%EC%9D%8C%EC%8B%9D%EB%B0%95%EB%AC%BC%EA%B4%80","naverUrl":"https://map.naver.com/p/search/%EB%82%A8%EB%8F%84%ED%96%A5%ED%86%A0%EC%9D%8C%EC%8B%9D%EB%B0%95%EB%AC%BC%EA%B4%80"},{"id":"1139688283","name":"무등콩물\u0026남도국밥","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"풍향동","address":"광주 북구 군왕로18번길 3-1 1층 (풍향동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%AC%B4%EB%93%B1%EC%BD%A9%EB%AC%BC%26%EB%82%A8%EB%8F%84%EA%B5%AD%EB%B0%A5","naverUrl":"https://map.naver.com/p/search/%EB%AC%B4%EB%93%B1%EC%BD%A9%EB%AC%BC%26%EB%82%A8%EB%8F%84%EA%B5%AD%EB%B0%A5"},{"id":"1139688015","name":"대성콩물 중흥본점","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"중흥동","address":"광주 북구 제봉로 272 1층 (중흥동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%8C%80%EC%84%B1%EC%BD%A9%EB%AC%BC%20%EC%A4%91%ED%9D%A5%EB%B3%B8%EC%A0%90","naverUrl":"https://map.naver.com/p/search/%EB%8C%80%EC%84%B1%EC%BD%A9%EB%AC%BC%20%EC%A4%91%ED%9D%A5%EB%B3%B8%EC%A0%90"},{"id":"1152663165","name":"안탈야케밥","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"용봉동","address":"광주 북구 반룡로28번길 35 1층 (용봉동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EC%95%88%ED%83%88%EC%95%BC%EC%BC%80%EB%B0%A5","naverUrl":"https://map.naver.com/p/search/%EC%95%88%ED%83%88%EC%95%BC%EC%BC%80%EB%B0%A5"},{"id":"1152663166","name":"대풍수","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"용봉동","address":"광주 북구 설죽로202번길 71-1 1층 (용봉동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%8C%80%ED%92%8D%EC%88%98","naverUrl":"https://map.naver.com/p/search/%EB%8C%80%ED%92%8D%EC%88%98"},{"id":"1152663196","name":"운암회수산","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"운암동","address":"광주 북구 서강로66번길 39 1층 (운암동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EC%9A%B4%EC%95%94%ED%9A%8C%EC%88%98%EC%82%B0","naverUrl":"https://map.naver.com/p/search/%EC%9A%B4%EC%95%94%ED%9A%8C%EC%88%98%EC%82%B0"},{"id":"995203444","name":"두꺼비게장백반","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"신안동","address":"광주 북구 중흥로 76 1층 (신안동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%91%90%EA%BA%BC%EB%B9%84%EA%B2%8C%EC%9E%A5%EB%B0%B1%EB%B0%98","naverUrl":"https://map.naver.com/p/search/%EB%91%90%EA%BA%BC%EB%B9%84%EA%B2%8C%EC%9E%A5%EB%B0%B1%EB%B0%98"},{"id":"995203037","name":"주디마리 전대점","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"용봉동","address":"광주 북구 우치로 86 지하1층 (용봉동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EC%A3%BC%EB%94%94%EB%A7%88%EB%A6%AC%20%EC%A0%84%EB%8C%80%EC%A0%90","naverUrl":"https://map.naver.com/p/search/%EC%A3%BC%EB%94%94%EB%A7%88%EB%A6%AC%20%EC%A0%84%EB%8C%80%EC%A0%90"},{"id":"994422475","name":"라멘키노리","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"용봉동","address":"광주 북구 호동로 9-1 1층 (용봉동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%9D%BC%EB%A9%98%ED%82%A4%EB%85%B8%EB%A6%AC","naverUrl":"https://map.naver.com/p/search/%EB%9D%BC%EB%A9%98%ED%82%A4%EB%85%B8%EB%A6%AC"},{"id":"970580039","name":"득량만횟집","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"우산동","address":"광주 북구 동문대로97번길 81 1층 (우산동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%93%9D%EB%9F%89%EB%A7%8C%ED%9A%9F%EC%A7%91","naverUrl":"https://map.naver.com/p/search/%EB%93%9D%EB%9F%89%EB%A7%8C%ED%9A%9F%EC%A7%91"},{"id":"954111001","name":"무등콩물국수팥죽","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"두암동","address":"광주 북구 면앙로155번길 6 1층 (두암동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%AC%B4%EB%93%B1%EC%BD%A9%EB%AC%BC%EA%B5%AD%EC%88%98%ED%8C%A5%EC%A3%BD","naverUrl":"https://map.naver.com/p/search/%EB%AC%B4%EB%93%B1%EC%BD%A9%EB%AC%BC%EA%B5%AD%EC%88%98%ED%8C%A5%EC%A3%BD"},{"id":"954110511","name":"봉위치킨","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"중흥동","address":"광주 북구 자미로66번길 59 1층 (중흥동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%B4%89%EC%9C%84%EC%B9%98%ED%82%A8","naverUrl":"https://map.naver.com/p/search/%EB%B4%89%EC%9C%84%EC%B9%98%ED%82%A8"},{"id":"954110350","name":"다원","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"용봉동","address":"광주 북구 설죽로202번길 98 1층 (용봉동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%8B%A4%EC%9B%90%20%EC%9A%A9%EB%B4%89%EB%8F%99","naverUrl":"https://map.naver.com/p/search/%EB%8B%A4%EC%9B%90%20%EC%9A%A9%EB%B4%89%EB%8F%99"},{"id":"954109793","name":"박소영왕만두왕찐빵","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"운암동","address":"광주 북구 대자로 64 1층 103호 (운암동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%B0%95%EC%86%8C%EC%98%81%EC%99%95%EB%A7%8C%EB%91%90%EC%99%95%EC%B0%90%EB%B9%B5","naverUrl":"https://map.naver.com/p/search/%EB%B0%95%EC%86%8C%EC%98%81%EC%99%95%EB%A7%8C%EB%91%90%EC%99%95%EC%B0%90%EB%B9%B5"},{"id":"754555267","name":"불티나튀김","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"오치동","address":"광주 북구 안산로 21 1층 (오치동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%B6%88%ED%8B%B0%EB%82%98%ED%8A%80%EA%B9%80","naverUrl":"https://map.naver.com/p/search/%EB%B6%88%ED%8B%B0%EB%82%98%ED%8A%80%EA%B9%80"},{"id":"754554258","name":"어울림숙성회\u0026참치","area":"용봉·운암·북구","district":"광주 북구","neighborhood":"오치동","address":"광주 북구 서하로 193 1층 (오치동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EC%96%B4%EC%9A%B8%EB%A6%BC%EC%88%99%EC%84%B1%ED%9A%8C%26%EC%B0%B8%EC%B9%98","naverUrl":"https://map.naver.com/p/search/%EC%96%B4%EC%9A%B8%EB%A6%BC%EC%88%99%EC%84%B1%ED%9A%8C%26%EC%B0%B8%EC%B9%98"},{"id":"1220690694","name":"남군갈비","area":"동명·충장·동구","district":"광주 동구","neighborhood":"용산동","address":"광주 동구 화산로 327 1층 (용산동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%82%A8%EA%B5%B0%EA%B0%88%EB%B9%84","naverUrl":"https://map.naver.com/p/search/%EB%82%A8%EA%B5%B0%EA%B0%88%EB%B9%84"},{"id":"1218124679","name":"뼈대있는집감자탕 충장점","area":"동명·충장·동구","district":"광주 동구","neighborhood":"충장로1가","address":"광주 동구 충장로 97-2 1층 (충장로1가)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%BC%88%EB%8C%80%EC%9E%88%EB%8A%94%EC%A7%91%EA%B0%90%EC%9E%90%ED%83%95%20%EC%B6%A9%EC%9E%A5%EC%A0%90","naverUrl":"https://map.naver.com/p/search/%EB%BC%88%EB%8C%80%EC%9E%88%EB%8A%94%EC%A7%91%EA%B0%90%EC%9E%90%ED%83%95%20%EC%B6%A9%EC%9E%A5%EC%A0%90"},{"id":"1218122861","name":"충장옥 구시청본점","area":"동명·충장·동구","district":"광주 동구","neighborhood":"금동","address":"광주 동구 문화전당로35번길 29 (금동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EC%B6%A9%EC%9E%A5%EC%98%A5%20%EA%B5%AC%EC%8B%9C%EC%B2%AD%EB%B3%B8%EC%A0%90","naverUrl":"https://map.naver.com/p/search/%EC%B6%A9%EC%9E%A5%EC%98%A5%20%EA%B5%AC%EC%8B%9C%EC%B2%AD%EB%B3%B8%EC%A0%90"},{"id":"1200459534","name":"토메이스시","area":"동명·충장·동구","district":"광주 동구","neighborhood":"동명동","address":"광주 동구 동계천로 155 1층 (동명동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%ED%86%A0%EB%A9%94%EC%9D%B4%EC%8A%A4%EC%8B%9C","naverUrl":"https://map.naver.com/p/search/%ED%86%A0%EB%A9%94%EC%9D%B4%EC%8A%A4%EC%8B%9C"},{"id":"1200458405","name":"산수쌈밥","area":"동명·충장·동구","district":"광주 동구","neighborhood":"동명동","address":"광주 동구 동계로 11 1층 (동명동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EC%82%B0%EC%88%98%EC%8C%88%EB%B0%A5","naverUrl":"https://map.naver.com/p/search/%EC%82%B0%EC%88%98%EC%8C%88%EB%B0%A5"},{"id":"1168046000","name":"미노라멘","area":"동명·충장·동구","district":"광주 동구","neighborhood":"동명동","address":"광주 동구 동계로10번길 14 1층 (동명동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%AF%B8%EB%85%B8%EB%9D%BC%EB%A9%98","naverUrl":"https://map.naver.com/p/search/%EB%AF%B8%EB%85%B8%EB%9D%BC%EB%A9%98"},{"id":"1168045337","name":"마시타","area":"동명·충장·동구","district":"광주 동구","neighborhood":"대의동","address":"광주 동구 서석로85번길 8 1층 (대의동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%A7%88%EC%8B%9C%ED%83%80","naverUrl":"https://map.naver.com/p/search/%EB%A7%88%EC%8B%9C%ED%83%80"},{"id":"1168044818","name":"쿠로시로","area":"동명·충장·동구","district":"광주 동구","neighborhood":"금남로2가","address":"광주 동구 금남로 241-7 1층 (금남로2가)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EC%BF%A0%EB%A1%9C%EC%8B%9C%EB%A1%9C","naverUrl":"https://map.naver.com/p/search/%EC%BF%A0%EB%A1%9C%EC%8B%9C%EB%A1%9C"},{"id":"1156082376","name":"900달러","area":"동명·충장·동구","district":"광주 동구","neighborhood":"동명동","address":"광주 동구 동계천로 103-2 1층 (동명동)","memo":"","searchUrl":"https://map.kakao.com/link/search/900%EB%8B%AC%EB%9F%AC","naverUrl":"https://map.naver.com/p/search/900%EB%8B%AC%EB%9F%AC"},{"id":"1156082290","name":"어질현","area":"동명·충장·동구","district":"광주 동구","neighborhood":"동명동","address":"광주 동구 동계로13번길 19 (동명동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EC%96%B4%EC%A7%88%ED%98%84","naverUrl":"https://map.naver.com/p/search/%EC%96%B4%EC%A7%88%ED%98%84"},{"id":"1139688986","name":"도리깨마당","area":"동명·충장·동구","district":"광주 동구","neighborhood":"산수동","address":"광주 동구 필문대로191번길 5-21 (산수동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%8F%84%EB%A6%AC%EA%B9%A8%EB%A7%88%EB%8B%B9","naverUrl":"https://map.naver.com/p/search/%EB%8F%84%EB%A6%AC%EA%B9%A8%EB%A7%88%EB%8B%B9"},{"id":"1139687736","name":"1960백선청원모밀","area":"동명·충장·동구","district":"광주 동구","neighborhood":"충장로3가","address":"광주 동구 중앙로 174-1 1층 (충장로3가)","memo":"","searchUrl":"https://map.kakao.com/link/search/1960%EB%B0%B1%EC%84%A0%EC%B2%AD%EC%9B%90%EB%AA%A8%EB%B0%80","naverUrl":"https://map.naver.com/p/search/1960%EB%B0%B1%EC%84%A0%EC%B2%AD%EC%9B%90%EB%AA%A8%EB%B0%80"},{"id":"1152663183","name":"천지라멘","area":"동명·충장·동구","district":"광주 동구","neighborhood":"동명동","address":"광주 동구 동명로 45-1 1층 (동명동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EC%B2%9C%EC%A7%80%EB%9D%BC%EB%A9%98","naverUrl":"https://map.naver.com/p/search/%EC%B2%9C%EC%A7%80%EB%9D%BC%EB%A9%98"},{"id":"1152663185","name":"호시마츠라멘","area":"동명·충장·동구","district":"광주 동구","neighborhood":"장동","address":"광주 동구 제봉로110번길 15 1,2층 (장동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%ED%98%B8%EC%8B%9C%EB%A7%88%EC%B8%A0%EB%9D%BC%EB%A9%98","naverUrl":"https://map.naver.com/p/search/%ED%98%B8%EC%8B%9C%EB%A7%88%EC%B8%A0%EB%9D%BC%EB%A9%98"},{"id":"1152663188","name":"먹고또와","area":"동명·충장·동구","district":"광주 동구","neighborhood":"계림동","address":"광주 동구 동계천로 67 1층 (계림동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%A8%B9%EA%B3%A0%EB%98%90%EC%99%80","naverUrl":"https://map.naver.com/p/search/%EB%A8%B9%EA%B3%A0%EB%98%90%EC%99%80"},{"id":"1152663202","name":"베네치아 지산본점","area":"동명·충장·동구","district":"광주 동구","neighborhood":"지산동","address":"광주 동구 지호로124번길 16 (지산동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%B2%A0%EB%84%A4%EC%B9%98%EC%95%84%20%EC%A7%80%EC%82%B0%EB%B3%B8%EC%A0%90","naverUrl":"https://map.naver.com/p/search/%EB%B2%A0%EB%84%A4%EC%B9%98%EC%95%84%20%EC%A7%80%EC%82%B0%EB%B3%B8%EC%A0%90"},{"id":"790329160","name":"행복한담벼락","area":"동명·충장·동구","district":"광주 동구","neighborhood":"대의동","address":"광주 동구 서석로85번길 2 1층 (대의동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%ED%96%89%EB%B3%B5%ED%95%9C%EB%8B%B4%EB%B2%BC%EB%9D%BD","naverUrl":"https://map.naver.com/p/search/%ED%96%89%EB%B3%B5%ED%95%9C%EB%8B%B4%EB%B2%BC%EB%9D%BD"},{"id":"574798925","name":"나주식당","area":"동명·충장·동구","district":"광주 동구","neighborhood":"대인동","address":"광주 동구 동계천로53번길 2 (대인동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%82%98%EC%A3%BC%EC%8B%9D%EB%8B%B9","naverUrl":"https://map.naver.com/p/search/%EB%82%98%EC%A3%BC%EC%8B%9D%EB%8B%B9"},{"id":"1209641656","name":"월계수식당 본사직영수완점","area":"수완·광산","district":"광주 광산구","neighborhood":"장덕동","address":"광주 광산구 장신로 68 1층 103호 (장덕동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EC%9B%94%EA%B3%84%EC%88%98%EC%8B%9D%EB%8B%B9%20%EB%B3%B8%EC%82%AC%EC%A7%81%EC%98%81%EC%88%98%EC%99%84%EC%A0%90","naverUrl":"https://map.naver.com/p/search/%EC%9B%94%EA%B3%84%EC%88%98%EC%8B%9D%EB%8B%B9%20%EB%B3%B8%EC%82%AC%EC%A7%81%EC%98%81%EC%88%98%EC%99%84%EC%A0%90"},{"id":"1209640797","name":"도깨비대왕카스테라","area":"수완·광산","district":"광주 광산구","neighborhood":"장덕동","address":"광주 광산구 풍영로 219 1층 103호 (장덕동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%8F%84%EA%B9%A8%EB%B9%84%EB%8C%80%EC%99%95%EC%B9%B4%EC%8A%A4%ED%85%8C%EB%9D%BC","naverUrl":"https://map.naver.com/p/search/%EB%8F%84%EA%B9%A8%EB%B9%84%EB%8C%80%EC%99%95%EC%B9%B4%EC%8A%A4%ED%85%8C%EB%9D%BC"},{"id":"1209638472","name":"잇포 본점","area":"수완·광산","district":"광주 광산구","neighborhood":"장덕동","address":"광주 광산구 장신로19번안길 23-2 1층 (장덕동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EC%9E%87%ED%8F%AC%20%EB%B3%B8%EC%A0%90","naverUrl":"https://map.naver.com/p/search/%EC%9E%87%ED%8F%AC%20%EB%B3%B8%EC%A0%90"},{"id":"1152663159","name":"샵돼일리","area":"수완·광산","district":"광주 광산구","neighborhood":"하남동","address":"광주 광산구 하남대로54번안길 18 1층 (하남동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EC%83%B5%EB%8F%BC%EC%9D%BC%EB%A6%AC","naverUrl":"https://map.naver.com/p/search/%EC%83%B5%EB%8F%BC%EC%9D%BC%EB%A6%AC"},{"id":"1152663171","name":"브레드영","area":"수완·광산","district":"광주 광산구","neighborhood":"쌍암동","address":"광주 광산구 임방울대로825번길 22-57 1층 111호 (쌍암동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%B8%8C%EB%A0%88%EB%93%9C%EC%98%81","naverUrl":"https://map.naver.com/p/search/%EB%B8%8C%EB%A0%88%EB%93%9C%EC%98%81"},{"id":"1152663172","name":"미카도스시 광주하남점","area":"수완·광산","district":"광주 광산구","neighborhood":"하남동","address":"광주 광산구 용아로 406 1층 (하남동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%AF%B8%EC%B9%B4%EB%8F%84%EC%8A%A4%EC%8B%9C%20%EA%B4%91%EC%A3%BC%ED%95%98%EB%82%A8%EC%A0%90","naverUrl":"https://map.naver.com/p/search/%EB%AF%B8%EC%B9%B4%EB%8F%84%EC%8A%A4%EC%8B%9C%20%EA%B4%91%EC%A3%BC%ED%95%98%EB%82%A8%EC%A0%90"},{"id":"1152663173","name":"시에나카페\u0026페스츄리","area":"수완·광산","district":"광주 광산구","neighborhood":"하남동","address":"광주 광산구 단전둘레길 18 1-2층 103~104, 203호 (하남동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EC%8B%9C%EC%97%90%EB%82%98%EC%B9%B4%ED%8E%98%26%ED%8E%98%EC%8A%A4%EC%B8%84%EB%A6%AC","naverUrl":"https://map.naver.com/p/search/%EC%8B%9C%EC%97%90%EB%82%98%EC%B9%B4%ED%8E%98%26%ED%8E%98%EC%8A%A4%EC%B8%84%EB%A6%AC"},{"id":"1152663174","name":"고기짬뽕","area":"수완·광산","district":"광주 광산구","neighborhood":"하남동","address":"광주 광산구 단전둘레길 30 1층 (하남동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EA%B3%A0%EA%B8%B0%EC%A7%AC%EB%BD%95","naverUrl":"https://map.naver.com/p/search/%EA%B3%A0%EA%B8%B0%EC%A7%AC%EB%BD%95"},{"id":"1152663175","name":"마오 광주점","area":"수완·광산","district":"광주 광산구","neighborhood":"하남동","address":"광주 광산구 용아로400번길 30 피크닉몰 별관 2층 2001~2006호 (하남동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%A7%88%EC%98%A4%20%EA%B4%91%EC%A3%BC%EC%A0%90","naverUrl":"https://map.naver.com/p/search/%EB%A7%88%EC%98%A4%20%EA%B4%91%EC%A3%BC%EC%A0%90"},{"id":"1152663182","name":"바른샤브","area":"수완·광산","district":"광주 광산구","neighborhood":"쌍암동","address":"광주 광산구 첨단중앙로182번길 24-12 공원빌딩 2층 (쌍암동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%B0%94%EB%A5%B8%EC%83%A4%EB%B8%8C","naverUrl":"https://map.naver.com/p/search/%EB%B0%94%EB%A5%B8%EC%83%A4%EB%B8%8C"},{"id":"1152663198","name":"자연회수산","area":"수완·광산","district":"광주 광산구","neighborhood":"하남동","address":"광주 광산구 하남대로54번안길 42-1 1층 (하남동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EC%9E%90%EC%97%B0%ED%9A%8C%EC%88%98%EC%82%B0","naverUrl":"https://map.naver.com/p/search/%EC%9E%90%EC%97%B0%ED%9A%8C%EC%88%98%EC%82%B0"},{"id":"1052536783","name":"시장국밥집","area":"수완·광산","district":"광주 광산구","neighborhood":"송정동","address":"광주 광산구 광산로30번길 65 1층 (송정동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EC%8B%9C%EC%9E%A5%EA%B5%AD%EB%B0%A5%EC%A7%91","naverUrl":"https://map.naver.com/p/search/%EC%8B%9C%EC%9E%A5%EA%B5%AD%EB%B0%A5%EC%A7%91"},{"id":"996061393","name":"하남수산","area":"수완·광산","district":"광주 광산구","neighborhood":"월곡동","address":"광주 광산구 사암로 300 월곡시장 다-8 (월곡동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%ED%95%98%EB%82%A8%EC%88%98%EC%82%B0","naverUrl":"https://map.naver.com/p/search/%ED%95%98%EB%82%A8%EC%88%98%EC%82%B0"},{"id":"708932522","name":"계란밥","area":"수완·광산","district":"광주 광산구","neighborhood":"송정동","address":"광주 광산구 송정로8번길 13 1층 (송정동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EA%B3%84%EB%9E%80%EB%B0%A5","naverUrl":"https://map.naver.com/p/search/%EA%B3%84%EB%9E%80%EB%B0%A5"},{"id":"562299594","name":"서울곱창","area":"수완·광산","district":"광주 광산구","neighborhood":"송정동","address":"광주 광산구 송정로15번길 71 (송정동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EC%84%9C%EC%9A%B8%EA%B3%B1%EC%B0%BD","naverUrl":"https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%EA%B3%B1%EC%B0%BD"},{"id":"358801571","name":"송정떡갈비 1호점","area":"수완·광산","district":"광주 광산구","neighborhood":"송정동","address":"광주 광산구 광산로29번길 1 1층 (송정동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EC%86%A1%EC%A0%95%EB%96%A1%EA%B0%88%EB%B9%84%201%ED%98%B8%EC%A0%90","naverUrl":"https://map.naver.com/p/search/%EC%86%A1%EC%A0%95%EB%96%A1%EA%B0%88%EB%B9%84%201%ED%98%B8%EC%A0%90"},{"id":"188638700","name":"초돈","area":"수완·광산","district":"광주 광산구","neighborhood":"수완동","address":"광주 광산구 수완로74번길 30-6 (수완동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EC%B4%88%EB%8F%88%20%EC%88%98%EC%99%84%EB%8F%99","naverUrl":"https://map.naver.com/p/search/%EC%B4%88%EB%8F%88%20%EC%88%98%EC%99%84%EB%8F%99"},{"id":"1152649807","name":"해남성내식당","area":"남구","district":"광주 남구","neighborhood":"봉선동","address":"광주 남구 봉선로 21 JM빌딩 2층 (봉선동)","memo":"된장샤브","searchUrl":"https://map.kakao.com/link/search/%ED%95%B4%EB%82%A8%EC%84%B1%EB%82%B4%EC%8B%9D%EB%8B%B9","naverUrl":"https://map.naver.com/p/search/%ED%95%B4%EB%82%A8%EC%84%B1%EB%82%B4%EC%8B%9D%EB%8B%B9"},{"id":"1170633811","name":"텍사스파파크레페 광주주월점","area":"남구","district":"광주 남구","neighborhood":"주월동","address":"광주 남구 서문대로 768 상가동 1층 102호 (주월동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%ED%85%8D%EC%82%AC%EC%8A%A4%ED%8C%8C%ED%8C%8C%ED%81%AC%EB%A0%88%ED%8E%98%20%EA%B4%91%EC%A3%BC%EC%A3%BC%EC%9B%94%EC%A0%90","naverUrl":"https://map.naver.com/p/search/%ED%85%8D%EC%82%AC%EC%8A%A4%ED%8C%8C%ED%8C%8C%ED%81%AC%EB%A0%88%ED%8E%98%20%EA%B4%91%EC%A3%BC%EC%A3%BC%EC%9B%94%EC%A0%90"},{"id":"1168327890","name":"꿀돼지불붙었네","area":"남구","district":"광주 남구","neighborhood":"진월동","address":"광주 남구 광복마을3길 9 (진월동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EA%BF%80%EB%8F%BC%EC%A7%80%EB%B6%88%EB%B6%99%EC%97%88%EB%84%A4","naverUrl":"https://map.naver.com/p/search/%EA%BF%80%EB%8F%BC%EC%A7%80%EB%B6%88%EB%B6%99%EC%97%88%EB%84%A4"},{"id":"1152663184","name":"산쪼메 광주대점","area":"남구","district":"광주 남구","neighborhood":"진월동","address":"광주 남구 효덕로 272 1층 (진월동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EC%82%B0%EC%AA%BC%EB%A9%94%20%EA%B4%91%EC%A3%BC%EB%8C%80%EC%A0%90","naverUrl":"https://map.naver.com/p/search/%EC%82%B0%EC%AA%BC%EB%A9%94%20%EA%B4%91%EC%A3%BC%EB%8C%80%EC%A0%90"},{"id":"317251532","name":"멘타루","area":"남구","district":"광주 남구","neighborhood":"양림동","address":"광주 남구 제중로46번길 13 1층 (양림동)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%A9%98%ED%83%80%EB%A3%A8","naverUrl":"https://map.naver.com/p/search/%EB%A9%98%ED%83%80%EB%A3%A8"},{"id":"1152651403","name":"원조담양숯불갈비","area":"담양·근교","district":"전남 담양군","neighborhood":"봉산면 기곡리","address":"광주 담양군 봉산면 죽향대로 751 1-2층 (봉산면 기곡리)","memo":"쌍교 풀방시","searchUrl":"https://map.kakao.com/link/search/%EC%9B%90%EC%A1%B0%EB%8B%B4%EC%96%91%EC%88%AF%EB%B6%88%EA%B0%88%EB%B9%84","naverUrl":"https://map.naver.com/p/search/%EC%9B%90%EC%A1%B0%EB%8B%B4%EC%96%91%EC%88%AF%EB%B6%88%EA%B0%88%EB%B9%84"},{"id":"1152651263","name":"담양애꽃","area":"담양·근교","district":"전남 담양군","neighborhood":"봉산면 기곡리","address":"광주 담양군 봉산면 죽향대로 723 (봉산면 기곡리)","memo":"최애","searchUrl":"https://map.kakao.com/link/search/%EB%8B%B4%EC%96%91%EC%95%A0%EA%BD%83","naverUrl":"https://map.naver.com/p/search/%EB%8B%B4%EC%96%91%EC%95%A0%EA%BD%83"},{"id":"1152651009","name":"슬담","area":"담양·근교","district":"전남 담양군","neighborhood":"담양읍 삼만리","address":"광주 담양군 담양읍 선계길 31-6 (담양읍 삼만리)","memo":"카페","searchUrl":"https://map.kakao.com/link/search/%EC%8A%AC%EB%8B%B4%20%EB%8B%B4%EC%96%91%EC%9D%8D%20%EC%82%BC%EB%A7%8C%EB%A6%AC","naverUrl":"https://map.naver.com/p/search/%EC%8A%AC%EB%8B%B4%20%EB%8B%B4%EC%96%91%EC%9D%8D%20%EC%82%BC%EB%A7%8C%EB%A6%AC"},{"id":"1152650690","name":"보배가든","area":"담양·근교","district":"전남 담양군","neighborhood":"담양읍 향교리","address":"광주 담양군 담양읍 죽녹원로 157 1층 (담양읍 향교리)","memo":"떡갈비","searchUrl":"https://map.kakao.com/link/search/%EB%B3%B4%EB%B0%B0%EA%B0%80%EB%93%A0","naverUrl":"https://map.naver.com/p/search/%EB%B3%B4%EB%B0%B0%EA%B0%80%EB%93%A0"},{"id":"1196719548","name":"수려재 담양점","area":"담양·근교","district":"전남 담양군","neighborhood":"가사문학면 학선리","address":"광주 담양군 가사문학면 가사문학로 753-8 (가사문학면 학선리)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EC%88%98%EB%A0%A4%EC%9E%AC%20%EB%8B%B4%EC%96%91%EC%A0%90","naverUrl":"https://map.naver.com/p/search/%EC%88%98%EB%A0%A4%EC%9E%AC%20%EB%8B%B4%EC%96%91%EC%A0%90"},{"id":"1196719065","name":"숲속의무릉도원","area":"담양·근교","district":"전남 담양군","neighborhood":"가사문학면 가암리","address":"광주 담양군 가사문학면 남대덕로 53 (가사문학면 가암리)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EC%88%B2%EC%86%8D%EC%9D%98%EB%AC%B4%EB%A6%89%EB%8F%84%EC%9B%90","naverUrl":"https://map.naver.com/p/search/%EC%88%B2%EC%86%8D%EC%9D%98%EB%AC%B4%EB%A6%89%EB%8F%84%EC%9B%90"},{"id":"1152660458","name":"보자기","area":"담양·근교","district":"전남 담양군","neighborhood":"대전면 응용리","address":"광주 담양군 대전면 신룡길 73 1층 (대전면 응용리)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%B3%B4%EC%9E%90%EA%B8%B0","naverUrl":"https://map.naver.com/p/search/%EB%B3%B4%EC%9E%90%EA%B8%B0"},{"id":"1152659605","name":"고서옛날창평국밥","area":"담양·근교","district":"전남 담양군","neighborhood":"고서면 성월리","address":"광주 담양군 고서면 창평현로 224-12 1층 (고서면 성월리)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EA%B3%A0%EC%84%9C%EC%98%9B%EB%82%A0%EC%B0%BD%ED%8F%89%EA%B5%AD%EB%B0%A5","naverUrl":"https://map.naver.com/p/search/%EA%B3%A0%EC%84%9C%EC%98%9B%EB%82%A0%EC%B0%BD%ED%8F%89%EA%B5%AD%EB%B0%A5"},{"id":"1152657318","name":"담양창평신선국밥","area":"담양·근교","district":"전남 담양군","neighborhood":"담양읍 지침리","address":"광주 담양군 담양읍 죽녹원로 23 1층 (담양읍 지침리)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%8B%B4%EC%96%91%EC%B0%BD%ED%8F%89%EC%8B%A0%EC%84%A0%EA%B5%AD%EB%B0%A5","naverUrl":"https://map.naver.com/p/search/%EB%8B%B4%EC%96%91%EC%B0%BD%ED%8F%89%EC%8B%A0%EC%84%A0%EA%B5%AD%EB%B0%A5"},{"id":"1152656999","name":"옥빈관","area":"담양·근교","district":"전남 담양군","neighborhood":"담양읍 객사리","address":"광주 담양군 담양읍 죽녹원로 97 1층 (담양읍 객사리)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EC%98%A5%EB%B9%88%EA%B4%80","naverUrl":"https://map.naver.com/p/search/%EC%98%A5%EB%B9%88%EA%B4%80"},{"id":"1152656191","name":"호남숯불갈비","area":"담양·근교","district":"전남 담양군","neighborhood":"담양읍 남산리","address":"광주 담양군 담양읍 지침6길 36 (담양읍 남산리)","memo":"","searchUrl":"https://map.kakao.com/link/search/%ED%98%B8%EB%82%A8%EC%88%AF%EB%B6%88%EA%B0%88%EB%B9%84","naverUrl":"https://map.naver.com/p/search/%ED%98%B8%EB%82%A8%EC%88%AF%EB%B6%88%EA%B0%88%EB%B9%84"},{"id":"1152655910","name":"라온수제돈까스","area":"담양·근교","district":"전남 담양군","neighborhood":"담양읍 천변리","address":"광주 담양군 담양읍 천변5길 35 1층 (담양읍 천변리)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%9D%BC%EC%98%A8%EC%88%98%EC%A0%9C%EB%8F%88%EA%B9%8C%EC%8A%A4","naverUrl":"https://map.naver.com/p/search/%EB%9D%BC%EC%98%A8%EC%88%98%EC%A0%9C%EB%8F%88%EA%B9%8C%EC%8A%A4"},{"id":"1152655132","name":"담원","area":"담양·근교","district":"전남 담양군","neighborhood":"담양읍 천변리","address":"광주 담양군 담양읍 천변5길 29 (담양읍 천변리)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%8B%B4%EC%9B%90%20%EB%8B%B4%EC%96%91%EC%9D%8D%20%EC%B2%9C%EB%B3%80%EB%A6%AC","naverUrl":"https://map.naver.com/p/search/%EB%8B%B4%EC%9B%90%20%EB%8B%B4%EC%96%91%EC%9D%8D%20%EC%B2%9C%EB%B3%80%EB%A6%AC"},{"id":"1152652864","name":"복돼지숯불갈비","area":"담양·근교","district":"전남 담양군","neighborhood":"수북면 수북리","address":"광주 담양군 수북면 한수동로 579 (수북면 수북리)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%B3%B5%EB%8F%BC%EC%A7%80%EC%88%AF%EB%B6%88%EA%B0%88%EB%B9%84","naverUrl":"https://map.naver.com/p/search/%EB%B3%B5%EB%8F%BC%EC%A7%80%EC%88%AF%EB%B6%88%EA%B0%88%EB%B9%84"},{"id":"1152650277","name":"유동민물장어","area":"담양·근교","district":"전남 담양군","neighborhood":"담양읍 향교리","address":"광주 담양군 담양읍 서원길 39 (담양읍 향교리)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EC%9C%A0%EB%8F%99%EB%AF%BC%EB%AC%BC%EC%9E%A5%EC%96%B4","naverUrl":"https://map.naver.com/p/search/%EC%9C%A0%EB%8F%99%EB%AF%BC%EB%AC%BC%EC%9E%A5%EC%96%B4"},{"id":"1134859480","name":"신식당","area":"담양·근교","district":"전남 담양군","neighborhood":"담양읍 담주리","address":"전남 담양군 담양읍 담주2길 18-13 1층 (담양읍 담주리)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EC%8B%A0%EC%8B%9D%EB%8B%B9","naverUrl":"https://map.naver.com/p/search/%EC%8B%A0%EC%8B%9D%EB%8B%B9"},{"id":"1152663162","name":"등뼈감자탕\u0026등갈비 수북점","area":"담양·근교","district":"전남 담양군","neighborhood":"수북면 대방리","address":"전남 담양군 수북면 송정길 62-4 (수북면 대방리)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%93%B1%EB%BC%88%EA%B0%90%EC%9E%90%ED%83%95%26%EB%93%B1%EA%B0%88%EB%B9%84%20%EC%88%98%EB%B6%81%EC%A0%90","naverUrl":"https://map.naver.com/p/search/%EB%93%B1%EB%BC%88%EA%B0%90%EC%9E%90%ED%83%95%26%EB%93%B1%EA%B0%88%EB%B9%84%20%EC%88%98%EB%B6%81%EC%A0%90"},{"id":"358802605","name":"쌍교숯불갈비 담양본점","area":"담양·근교","district":"전남 담양군","neighborhood":"봉산면 양지리","address":"전남 담양군 봉산면 송강정로 212 (봉산면 양지리)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EC%8C%8D%EA%B5%90%EC%88%AF%EB%B6%88%EA%B0%88%EB%B9%84%20%EB%8B%B4%EC%96%91%EB%B3%B8%EC%A0%90","naverUrl":"https://map.naver.com/p/search/%EC%8C%8D%EA%B5%90%EC%88%AF%EB%B6%88%EA%B0%88%EB%B9%84%20%EB%8B%B4%EC%96%91%EB%B3%B8%EC%A0%90"},{"id":"358802145","name":"남도예담","area":"담양·근교","district":"전남 담양군","neighborhood":"월산면 화방리","address":"전남 담양군 월산면 담장로 143 1층 (월산면 화방리)","memo":"","searchUrl":"https://map.kakao.com/link/search/%EB%82%A8%EB%8F%84%EC%98%88%EB%8B%B4","naverUrl":"https://map.naver.com/p/search/%EB%82%A8%EB%8F%84%EC%98%88%EB%8B%B4"}]}</script>
+<script>
+(function () {
+  var DATA = JSON.parse(document.getElementById('spots-data').textContent);
+  var SPOTS = DATA.spots;
+  var PAGE = 20;
+
+  var state = { area: 'all', q: '', memoOnly: false, shown: 0, list: [] };
+
+  var elList = document.getElementById('list');
+  var elEmpty = document.getElementById('empty');
+  var elMoreWrap = document.getElementById('moreWrap');
+  var elMoreBtn = document.getElementById('moreBtn');
+  var elMoreRest = document.getElementById('moreRest');
+  var elInfo = document.getElementById('resultInfo');
+  var elQ = document.getElementById('q');
+  var elQClear = document.getElementById('qClear');
+  var elChips = document.getElementById('chips');
+  var elMemo = document.getElementById('memoToggle');
+  var elMemoCount = document.getElementById('memoCount');
+  var elPills = document.getElementById('areaPills');
+
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c];
+    });
+  }
+
+  function slug(name) {
+    return 's-' + name.replace(/\s+/g, '-');
+  }
+
+  // Header counts
+  document.querySelector('.fm-title .cnt').textContent = DATA.totalSpots;
+  elMemoCount.textContent = DATA.memoCount;
+  elPills.innerHTML = DATA.areas.map(function (a) {
+    return '<span>' + esc(a) + '<b>' + DATA.areaCounts[a] + '</b></span>';
+  }).join('');
+
+  // Area chips
+  var chipHtml = '<button class="chip active" type="button" data-area="all" role="tab" aria-selected="true">전체 <span class="c">' + DATA.totalSpots + '</span></button>';
+  DATA.areas.forEach(function (a) {
+    chipHtml += '<button class="chip" type="button" data-area="' + esc(a) + '" role="tab" aria-selected="false">' + esc(a) + ' <span class="c">' + DATA.areaCounts[a] + '</span></button>';
+  });
+  elChips.innerHTML = chipHtml;
+
+  function norm(s) { return String(s || '').toLowerCase().replace(/\s+/g, ' ').trim(); }
+
+  // precompute haystack
+  SPOTS.forEach(function (s) {
+    s._hay = norm([s.name, s.area, s.district, s.neighborhood, s.address, s.memo].join(' '));
+    s._elId = slug(s.name);
+  });
+
+  function applyFilters() {
+    var q = norm(state.q);
+    var terms = q ? q.split(' ').filter(Boolean) : [];
+    state.list = SPOTS.filter(function (s) {
+      if (state.area !== 'all' && s.area !== state.area) return false;
+      if (state.memoOnly && !s.memo) return false;
+      if (terms.length) {
+        for (var i = 0; i < terms.length; i++) {
+          if (s._hay.indexOf(terms[i]) === -1) return false;
+        }
+      }
+      return true;
+    });
+    state.shown = 0;
+    elList.innerHTML = '';
+    renderBatch();
+  }
+
+  function cardHtml(s) {
+    var memo = s.memo ? '<p class="memo"><span class="k">승현님 메모</span>' + esc(s.memo) + '</p>' : '';
+    var addrClean = s.address.replace(/\s*\([^()]*\)\s*$/, '');
+    var hood = s.neighborhood ? ' · <span class="hood">' + esc(s.neighborhood) + '</span>' : '';
+    return '<li class="card" id="' + esc(s._elId) + '">' +
+      '<div class="card-top">' +
+        '<h3 class="nm">' + esc(s.name) + '</h3>' +
+        '<span class="badge">' + esc(s.area) + '</span>' +
+      '</div>' +
+      '<p class="addr">' + esc(addrClean) + hood + '</p>' +
+      memo +
+      '<div class="acts">' +
+        '<a class="mini kakao" href="' + esc(s.searchUrl) + '" target="_blank" rel="noopener">카카오맵</a>' +
+        '<a class="mini naver" href="' + esc(s.naverUrl) + '" target="_blank" rel="noopener">네이버지도</a>' +
+      '</div>' +
+    '</li>';
+  }
+
+  function renderBatch() {
+    var total = state.list.length;
+    var end = Math.min(total, state.shown + PAGE);
+    if (end > state.shown) {
+      var buf = '';
+      for (var i = state.shown; i < end; i++) buf += cardHtml(state.list[i]);
+      elList.insertAdjacentHTML('beforeend', buf);
+      state.shown = end;
+    }
+    elEmpty.hidden = total !== 0;
+    var rest = total - state.shown;
+    elMoreWrap.hidden = rest <= 0;
+    if (rest > 0) {
+      elMoreRest.textContent = '· 남은 ' + rest + '곳';
+    }
+    updateInfo();
+  }
+
+  function updateInfo() {
+    var total = state.list.length;
+    if (!total) { elInfo.textContent = ''; return; }
+    if (state.shown < total) {
+      elInfo.innerHTML = '<b>' + total + '</b>곳 중 ' + state.shown + '곳 표시 중';
+    } else {
+      elInfo.innerHTML = '<b>' + total + '</b>곳 모두 표시';
+    }
+  }
+
+  elMoreBtn.addEventListener('click', renderBatch);
+
+  elChips.addEventListener('click', function (e) {
+    var btn = e.target.closest('.chip');
+    if (!btn) return;
+    var area = btn.getAttribute('data-area');
+    if (area === state.area) return;
+    state.area = area;
+    Array.prototype.forEach.call(elChips.children, function (c) {
+      var on = c === btn;
+      c.classList.toggle('active', on);
+      c.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    applyFilters();
+  });
+
+  elMemo.addEventListener('click', function () {
+    state.memoOnly = !state.memoOnly;
+    elMemo.setAttribute('aria-pressed', state.memoOnly ? 'true' : 'false');
+    applyFilters();
+  });
+
+  var qTimer = null;
+  elQ.addEventListener('input', function () {
+    state.q = elQ.value;
+    elQClear.hidden = !elQ.value;
+    clearTimeout(qTimer);
+    qTimer = setTimeout(applyFilters, 120);
+  });
+  elQClear.addEventListener('click', function () {
+    elQ.value = '';
+    state.q = '';
+    elQClear.hidden = true;
+    applyFilters();
+    elQ.focus();
+  });
+
+  function focusFromHash() {
+    var h = location.hash;
+    if (!h || h.indexOf('#s-') !== 0) { applyFilters(); return; }
+    var target = decodeURIComponent(h.slice(1));
+    var idx = -1;
+    for (var i = 0; i < SPOTS.length; i++) {
+      if (SPOTS[i]._elId === target) { idx = i; break; }
+    }
+    if (idx === -1) { applyFilters(); return; }
+    // reset filters so the spot is reachable
+    state.area = 'all'; state.q = ''; state.memoOnly = false;
+    elQ.value = ''; elQClear.hidden = true;
+    elMemo.setAttribute('aria-pressed', 'false');
+    Array.prototype.forEach.call(elChips.children, function (c, i) {
+      var on = i === 0;
+      c.classList.toggle('active', on);
+      c.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    state.list = SPOTS.slice();
+    state.shown = 0;
+    elList.innerHTML = '';
+    // render up through the target card (batches of 20)
+    var need = idx + 1;
+    while (state.shown < need) renderBatch();
+    var card = document.getElementById(target);
+    if (card) {
+      card.classList.add('flash');
+      requestAnimationFrame(function () {
+        card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      });
+      setTimeout(function () { card.classList.remove('flash'); }, 2600);
+    }
+    updateInfo();
+  }
+
+  window.addEventListener('hashchange', focusFromHash);
+  focusFromHash();
+})();
+</script>
+</body>
+</html>
