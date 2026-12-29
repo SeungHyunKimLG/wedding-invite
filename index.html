@@ -13,23 +13,26 @@
 <meta property="og:image" content="https://seunghyunkimlg.github.io/wedding-invite/assets/couple-hero.png">
 <meta name="twitter:card" content="summary_large_image">
 <title>김승현 ♥ 조민주 결혼합니다</title>
+
+<!-- Webfonts: Gowun Batang (KR serif headings) · Cormorant Garamond (Latin display) · Pretendard (clean KR UI) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Gowun+Batang:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23F8F5EF'/%3E%3Ctext x='16' y='22' font-size='16' text-anchor='middle' fill='%236B2737'%3E%E2%99%A5%3C/text%3E%3C/svg%3E">
+
 <style>
   /*
-   * Visual concept candidates (own-look):
-   * 1. A linen-bound wedding stationery card (warm cream, burgundy ink, hand-drawn couple art)
-   * 2. A folded Gwangju travel pamphlet (sage map lines, numbered pins, ticket stubs)
-   * 3. A summer botanical dinner menu (olive sprigs, crisp rules, airy serif)
-   * Chosen: Warm cream wedding letter stationery paired with a clean folded Gwangju food-map insert,
-   * matching the Barunson Letter B reference and the July summer wedding in Sangmu, Gwangju.
-   * Ground: #F8F5EF warm cream paper, crisp #FFFFFF reading cards, #6B2737 burgundy ink, #6E7E63 sage accents.
+   * Concept: a linen-bound wedding stationery card (warm cream paper, burgundy ink) with a
+   * folded Gwangju food-map insert. Palette: #F8F5EF cream, #6B2737 burgundy, #5E7054 sage.
+   * Type: Cormorant Garamond (display Latin) + Gowun Batang (Korean serif) + Pretendard (UI).
    */
-
   :root {
     --paper: #F8F5EF;
     --hero-bg: #F6F3EC;
     --card: #FFFFFF;
     --ink: #2A2522;
-    --muted: #766B63;
+    --muted: #7A6F66;
     --line: #E6DDD2;
     --wine: #6B2737;
     --wine-soft: #F3E9EC;
@@ -37,6 +40,9 @@
     --sage-soft: #ECF1E8;
     --gold: #B08D57;
     --shadow: 0 10px 30px rgba(42, 37, 34, 0.06);
+    --serif: 'Gowun Batang', 'Noto Serif KR', 'Nanum Myeongjo', Georgia, serif;
+    --display: 'Cormorant Garamond', 'Gowun Batang', Georgia, serif;
+    --sans: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
   }
 
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
@@ -47,10 +53,12 @@
     margin: 0;
     background: #EFEAE1;
     color: var(--ink);
-    font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
+    font-family: var(--sans);
     font-size: 15px;
-    line-height: 1.65;
+    line-height: 1.68;
+    letter-spacing: -0.005em;
     -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
   }
 
   .invite-shell {
@@ -72,110 +80,141 @@
     }
   }
 
-  /* Preview Banner */
+  /* Draft ribbon */
   .draft-ribbon {
     background: var(--wine);
     color: #FAF6F2;
     text-align: center;
-    font-size: 12px;
-    padding: 7px 14px;
+    font-size: 11.5px;
+    font-weight: 500;
     letter-spacing: 0.02em;
+    padding: 8px 14px;
   }
 
   /* Hero */
   .hero {
     background: var(--hero-bg);
     text-align: center;
-    padding: 44px 28px 34px;
+    padding: 48px 28px 36px;
     border-bottom: 1px solid var(--line);
   }
 
   .save-the-date {
-    font-family: 'Bodoni Moda', Georgia, serif;
-    font-size: 12px;
-    letter-spacing: 0.28em;
+    font-family: var(--display);
+    font-size: 13.5px;
+    font-weight: 500;
+    letter-spacing: 0.34em;
+    text-indent: 0.34em;
     color: var(--wine);
     text-transform: uppercase;
-    margin-bottom: 22px;
+    margin-bottom: 20px;
   }
 
   .couple-names {
-    font-family: 'Hahmlet', Georgia, serif;
-    font-size: 23px;
-    font-weight: 500;
-    letter-spacing: 0.14em;
+    font-family: var(--serif);
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-indent: 0.16em;
     color: var(--ink);
     line-height: 1.5;
   }
 
   .couple-names .amp {
     display: block;
-    font-family: 'Bodoni Moda', Georgia, serif;
-    font-size: 26px;
+    font-family: var(--display);
+    font-style: italic;
+    font-size: 30px;
     font-weight: 400;
     color: var(--wine);
-    margin: 2px 0;
+    margin: 0 0 2px;
     letter-spacing: 0;
+    text-indent: 0;
   }
 
   .hero-art {
     width: 100%;
-    max-width: 300px;
-    margin: 14px auto 10px;
+    max-width: 280px;
+    margin: 16px auto 12px;
     display: block;
     mix-blend-mode: multiply;
-    border-radius: 12px;
+  }
+
+  .hero-rule {
+    width: 34px;
+    height: 1px;
+    background: var(--gold);
+    opacity: 0.7;
+    margin: 6px auto 14px;
   }
 
   .hero-date {
-    font-family: 'Bodoni Moda', 'Hahmlet', Georgia, serif;
-    font-size: 15px;
-    letter-spacing: 0.14em;
+    font-family: var(--display);
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: 0.16em;
     color: var(--wine);
-    margin-top: 8px;
+    margin-top: 0;
   }
 
   .hero-venue {
-    font-size: 13px;
+    font-size: 12.5px;
+    letter-spacing: 0.04em;
     color: var(--muted);
-    margin-top: 6px;
+    margin-top: 4px;
   }
 
   /* Sections */
   section {
-    padding: 44px 24px;
+    padding: 54px 24px 50px;
     border-bottom: 1px solid var(--line);
   }
 
-  section.white {
-    background: var(--card);
+  section.white { background: var(--card); }
+
+  .sec-kicker {
+    font-family: var(--display);
+    font-style: italic;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    color: var(--gold);
+    text-align: center;
+    margin-bottom: 6px;
   }
 
   .sec-title {
-    font-family: 'Hahmlet', Georgia, serif;
-    font-size: 20px;
-    font-weight: 500;
+    font-family: var(--serif);
+    font-size: 21px;
+    font-weight: 700;
     color: var(--sage);
     text-align: center;
-    margin: 0 0 8px;
-    letter-spacing: 0.04em;
+    margin: 0 0 10px;
+    letter-spacing: 0.05em;
+    text-indent: 0.05em;
   }
 
   .sec-sub {
     text-align: center;
-    font-size: 13px;
+    font-size: 12.8px;
+    line-height: 1.7;
     color: var(--muted);
-    margin: 0 0 24px;
+    margin: 0 auto 26px;
+    max-width: 320px;
+    word-break: keep-all;
   }
+
+  .sec-sub strong { color: var(--sage); font-weight: 600; }
 
   /* Greeting */
   .greeting-body {
     text-align: center;
-    font-family: 'Hahmlet', Georgia, serif;
+    font-family: var(--serif);
     font-size: 15px;
-    line-height: 2;
+    line-height: 2.06;
+    letter-spacing: 0.005em;
     color: #3E3631;
-    margin: 20px 0 30px;
+    margin: 22px 0 30px;
     word-break: keep-all;
   }
 
@@ -188,27 +227,29 @@
   }
 
   .family-row {
-    font-size: 15px;
+    font-size: 14.5px;
     margin: 8px 0;
     color: var(--ink);
   }
 
   .family-row .rel {
-    font-size: 13px;
+    font-size: 12.5px;
     color: var(--muted);
     margin: 0 6px;
   }
 
   .family-row strong {
-    font-family: 'Hahmlet', Georgia, serif;
-    font-weight: 600;
+    font-family: var(--serif);
+    font-weight: 700;
+    letter-spacing: 0.04em;
   }
 
   /* Calendar & Countdown */
   .date-headline {
     text-align: center;
-    font-family: 'Hahmlet', Georgia, serif;
+    font-family: var(--serif);
     font-size: 16px;
+    letter-spacing: 0.02em;
     margin-bottom: 22px;
     color: var(--ink);
   }
@@ -222,9 +263,10 @@
 
   .cal-month {
     text-align: center;
-    font-family: 'Hahmlet', Georgia, serif;
+    font-family: var(--serif);
     font-size: 17px;
-    font-weight: 600;
+    font-weight: 700;
+    letter-spacing: 0.04em;
     color: var(--wine);
     margin-bottom: 14px;
   }
@@ -238,7 +280,7 @@
   }
 
   .cal-head {
-    font-size: 12px;
+    font-size: 11.5px;
     color: var(--muted);
     padding-bottom: 6px;
     font-weight: 500;
@@ -281,30 +323,31 @@
     background: var(--card);
     border: 1px solid var(--line);
     border-radius: 12px;
-    padding: 10px 4px;
+    padding: 10px 4px 9px;
   }
 
   .cd-num {
-    font-family: 'Bodoni Moda', Georgia, serif;
-    font-size: 22px;
+    font-family: var(--display);
+    font-size: 24px;
     font-weight: 600;
     color: var(--wine);
-    line-height: 1.2;
+    line-height: 1.15;
+    font-variant-numeric: tabular-nums;
   }
 
   .cd-lbl {
-    font-size: 11px;
+    font-size: 10px;
     color: var(--muted);
     margin-top: 2px;
-    letter-spacing: 0.04em;
+    letter-spacing: 0.12em;
   }
 
   .dday-line {
-    font-size: 13px;
+    font-size: 12.8px;
     color: var(--muted);
   }
 
-  .dday-line strong { color: var(--wine); }
+  .dday-line strong { color: var(--wine); font-weight: 600; }
 
   /* Gallery placeholder */
   .gallery-grid {
@@ -351,7 +394,7 @@
   }
 
   .gallery-slot-title {
-    font-family: 'Hahmlet', Georgia, serif;
+    font-family: var(--serif);
     font-size: 14px;
     color: var(--ink);
   }
@@ -359,15 +402,16 @@
   /* Location */
   .venue-name {
     text-align: center;
-    font-family: 'Hahmlet', Georgia, serif;
-    font-size: 18px;
-    font-weight: 600;
+    font-family: var(--serif);
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
     margin: 0 0 4px;
   }
 
   .venue-hall {
     text-align: center;
-    font-size: 14px;
+    font-size: 13.5px;
     color: var(--wine);
     font-weight: 600;
     margin-bottom: 10px;
@@ -375,9 +419,9 @@
 
   .venue-addr {
     text-align: center;
-    font-size: 14px;
+    font-size: 13.5px;
     color: var(--muted);
-    margin-bottom: 14px;
+    margin-bottom: 16px;
   }
 
   .btn-row {
@@ -399,29 +443,33 @@
     border: 1px solid var(--line);
     background: var(--card);
     color: var(--ink);
-    font-size: 14px;
+    font-size: 13.5px;
     font-weight: 600;
+    letter-spacing: 0.01em;
     font-family: inherit;
     text-decoration: none;
     cursor: pointer;
-    transition: transform 0.1s ease, background 0.15s ease;
+    transition: transform 0.1s ease, background 0.15s ease, box-shadow 0.15s ease;
   }
 
   .btn:active { transform: scale(0.97); }
+
   .btn.primary {
     background: var(--wine);
     color: #FFFFFF;
     border-color: var(--wine);
+    box-shadow: 0 6px 16px rgba(107, 39, 55, 0.22);
   }
   .btn.sage {
     background: var(--sage);
     color: #FFFFFF;
     border-color: var(--sage);
+    box-shadow: 0 6px 16px rgba(94, 112, 84, 0.2);
   }
   .btn.sm {
     min-height: 38px;
     padding: 0 12px;
-    font-size: 13px;
+    font-size: 12.5px;
     border-radius: 10px;
   }
 
@@ -451,7 +499,7 @@
     border-radius: 14px;
     padding: 14px 16px;
     border: 1px solid var(--line);
-    font-size: 13.5px;
+    font-size: 13.2px;
   }
 
   .info-item {
@@ -466,133 +514,190 @@
   .info-item .k { color: var(--muted); flex-shrink: 0; }
   .info-item .v { text-align: right; color: var(--ink); font-weight: 500; }
 
-  /* Gwangju Food Map */
+  /* ---------- Gwangju Food Map (compact summary) ---------- */
   .map-badge {
     display: inline-block;
     background: var(--sage-soft);
     color: var(--sage);
     font-size: 12px;
     font-weight: 600;
-    padding: 4px 10px;
+    letter-spacing: 0.01em;
+    padding: 5px 12px;
     border-radius: 999px;
-    margin-bottom: 10px;
+    margin-bottom: 14px;
   }
 
-  .filter-strip {
-    display: flex;
-    gap: 6px;
-    overflow-x: auto;
-    padding: 2px 0 12px;
-    scrollbar-width: none;
-  }
+  .fm-head { text-align: center; }
 
-  .filter-strip::-webkit-scrollbar { display: none; }
-
-  .chip {
-    flex-shrink: 0;
-    min-height: 36px;
-    padding: 0 13px;
-    border-radius: 999px;
-    border: 1px solid var(--line);
-    background: var(--card);
-    color: var(--muted);
-    font-size: 13px;
-    font-weight: 600;
-    font-family: inherit;
-    cursor: pointer;
-  }
-
-  .chip.active {
-    background: var(--sage);
-    color: #FFFFFF;
-    border-color: var(--sage);
-  }
-
-  .gwangju-svg-box {
+  .fm-map-box {
     background: #F1F4EE;
     border: 1px solid #D5DDD0;
     border-radius: 18px;
     overflow: hidden;
-    margin-bottom: 14px;
+    margin: 0 0 12px;
     box-shadow: var(--shadow);
   }
 
-  .gwangju-svg-box svg {
-    display: block;
-    width: 100%;
-    height: auto;
+  .fm-map-box svg { display: block; width: 100%; height: auto; }
+
+  .fm-map-box svg text { font-family: var(--sans); }
+
+  .fm-area-label {
+    font-size: 9.5px;
+    font-weight: 600;
+    fill: #4E5F45;
+    letter-spacing: -0.01em;
   }
 
-  .spot-pin { cursor: pointer; transition: transform 0.15s ease; }
-  .spot-pin:hover { opacity: 0.9; }
+  .fm-area-num {
+    font-family: var(--display);
+    font-size: 16px;
+    font-weight: 600;
+    fill: #3E4E36;
+  }
 
-  .spot-list {
+  .fm-area-small { font-size: 7.5px; font-weight: 500; fill: #6E7F64; }
+
+  .fm-venue-label {
+    font-size: 8.6px;
+    font-weight: 700;
+    fill: #FFFFFF;
+  }
+
+  .fm-legend {
     display: flex;
-    flex-direction: column;
-    gap: 10px;
+    flex-wrap: wrap;
+    gap: 6px;
+    justify-content: center;
+    margin: 0 0 18px;
   }
 
-  .spot-card {
+  .fm-legend span {
+    font-size: 11.5px;
+    color: var(--muted);
     background: var(--card);
     border: 1px solid var(--line);
-    border-radius: 15px;
-    padding: 14px 15px;
+    border-radius: 999px;
+    padding: 4px 10px;
+  }
+
+  .fm-legend b { color: var(--sage); font-weight: 600; margin-left: 3px; }
+
+  .fm-picks-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    margin: 0 2px 10px;
+  }
+
+  .fm-picks-head .t {
+    font-family: var(--serif);
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--ink);
+    letter-spacing: 0.02em;
+  }
+
+  .fm-picks-head .n {
+    font-size: 11.5px;
+    color: var(--muted);
+  }
+
+  .fm-picks {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 9px;
+    margin-bottom: 20px;
+  }
+
+  .fm-pick {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 12px 13px 11px;
+    text-align: left;
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
     transition: border-color 0.15s ease, box-shadow 0.15s ease;
   }
 
-  .spot-card.active {
-    border-color: var(--wine);
-    box-shadow: 0 6px 20px rgba(107, 39, 55, 0.11);
-  }
+  .fm-pick:active { border-color: var(--wine); }
 
-  .spot-top {
-    display: flex;
-    align-items: flex-start;
-    gap: 10px;
-  }
-
-  .spot-num {
-    width: 26px;
-    height: 26px;
-    border-radius: 999px;
-    background: var(--sage);
-    color: #FFFFFF;
-    font-size: 13px;
+  .fm-pick .nm {
+    font-family: var(--serif);
+    font-size: 14px;
     font-weight: 700;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-    margin-top: 2px;
-  }
-
-  .spot-card.active .spot-num { background: var(--wine); }
-
-  .spot-title {
-    font-family: 'Hahmlet', Georgia, serif;
-    font-size: 15.5px;
-    font-weight: 600;
     color: var(--ink);
-  }
-
-  .spot-meta {
-    font-size: 12px;
-    color: var(--sage);
-    font-weight: 600;
-    margin-top: 1px;
-  }
-
-  .spot-desc {
-    font-size: 13.5px;
-    color: #4A423C;
-    margin: 8px 0 10px;
+    line-height: 1.35;
+    letter-spacing: 0.01em;
     word-break: keep-all;
   }
 
-  .spot-links {
+  .fm-pick .ar {
+    font-size: 11px;
+    color: var(--sage);
+    font-weight: 600;
+  }
+
+  .fm-pick .memo {
+    align-self: flex-start;
+    font-size: 11.5px;
+    font-weight: 600;
+    color: var(--wine);
+    background: var(--wine-soft);
+    border-radius: 8px;
+    padding: 3px 8px;
+    line-height: 1.4;
+  }
+
+  .fm-cta {
     display: flex;
-    gap: 8px;
-    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-height: 52px;
+    border-radius: 14px;
+    background: var(--wine);
+    color: #FFFFFF;
+    font-family: var(--serif);
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    text-decoration: none;
+    box-shadow: 0 10px 22px rgba(107, 39, 55, 0.22);
+  }
+
+  .fm-cta .arrow {
+    font-family: var(--sans);
+    font-weight: 500;
+    transform: translateY(-0.5px);
+  }
+
+  .fm-cta:active { transform: scale(0.985); }
+
+  .fm-link-row {
+    text-align: center;
+    margin-top: 12px;
+  }
+
+  .fm-link-row a {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--sage);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-color: rgba(94, 112, 84, 0.4);
+  }
+
+  .fm-note {
+    text-align: center;
+    font-size: 11.5px;
+    color: var(--muted);
+    margin: 14px 0 0;
+    line-height: 1.6;
   }
 
   /* Account Accordion */
@@ -611,7 +716,7 @@
     border: none;
     background: var(--card);
     color: var(--ink);
-    font-size: 15px;
+    font-size: 14.5px;
     font-weight: 600;
     font-family: inherit;
     display: flex;
@@ -636,7 +741,7 @@
     gap: 10px;
     padding: 8px 0;
     border-bottom: 1px dashed #DFD5C8;
-    font-size: 13.5px;
+    font-size: 13.2px;
   }
 
   .acct-row:last-child { border-bottom: none; }
@@ -662,7 +767,7 @@
     border: 1px solid var(--line);
     background: var(--card);
     color: var(--muted);
-    font-size: 14px;
+    font-size: 13.5px;
     font-weight: 600;
     font-family: inherit;
     cursor: pointer;
@@ -676,7 +781,7 @@
 
   .field-label {
     display: block;
-    font-size: 13px;
+    font-size: 12.5px;
     color: var(--muted);
     margin: 10px 0 5px;
     font-weight: 600;
@@ -708,23 +813,33 @@
     background: var(--card);
     border: 1px solid var(--line);
     border-radius: 18px;
-    padding: 20px 18px;
+    padding: 22px 18px 20px;
     text-align: center;
   }
 
-  .qr-placeholder {
-    width: 120px;
-    height: 120px;
-    margin: 10px auto 12px;
-    border-radius: 14px;
-    border: 2px dashed #CBBFB0;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
+  .qr-img {
+    width: 132px;
+    height: 132px;
+    display: block;
+    margin: 12px auto 10px;
+    border-radius: 10px;
+    border: 1px solid #EFE7DC;
+    background: #FFFFFF;
+  }
+
+  .qr-cap {
+    font-family: var(--serif);
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--ink);
+    letter-spacing: 0.02em;
+  }
+
+  .qr-sub {
     font-size: 12px;
     color: var(--muted);
-    background: var(--paper);
+    margin: 6px 0 14px;
+    line-height: 1.65;
   }
 
   /* Floating Quick Bar */
@@ -733,7 +848,7 @@
     left: 50%;
     transform: translateX(-50%);
     bottom: calc(12px + env(safe-area-inset-bottom));
-    background: rgba(42, 37, 34, 0.92);
+    background: rgba(42, 37, 34, 0.94);
     color: #FFFFFF;
     padding: 6px;
     border-radius: 999px;
@@ -741,7 +856,6 @@
     gap: 2px;
     box-shadow: 0 10px 28px rgba(0,0,0,0.22);
     z-index: 50;
-    backdrop-filter: blur(8px);
   }
 
   .quick-bar a {
@@ -807,7 +921,7 @@
 <body>
 
 <div class="invite-shell">
-  <div class="draft-ribbon">1차 시안 · 스튜디오 촬영 후 사진/문구/계좌/맛집 확정</div>
+  <div class="draft-ribbon">1차 시안 · 스튜디오 촬영 후 사진/문구/계좌 확정</div>
 
   <!-- Hero -->
   <header class="hero" id="top">
@@ -818,12 +932,14 @@
       조민주
     </div>
     <img class="hero-art" src="assets/couple-hero.png" alt="김승현 조민주 웨딩 일러스트">
-    <div class="hero-date">2027.07.17. SAT. 13:00</div>
+    <div class="hero-rule"></div>
+    <div class="hero-date">2027. 07. 17. SAT. 13:00</div>
     <div class="hero-venue">광주 JS웨딩컨벤션 3층</div>
   </header>
 
   <!-- Greeting -->
   <section id="greeting">
+    <div class="sec-kicker">Invitation</div>
     <h2 class="sec-title">초대합니다</h2>
     <p class="greeting-body">
       함께 걷는 날들이 점점 더 좋아져<br>
@@ -839,6 +955,7 @@
 
   <!-- Date & Calendar -->
   <section class="white" id="schedule">
+    <div class="sec-kicker">Save the Date</div>
     <h2 class="sec-title">예식 일정</h2>
     <div class="date-headline">2027년 7월 17일 토요일 오후 1시</div>
 
@@ -860,11 +977,12 @@
 
   <!-- Gallery -->
   <section id="gallery">
+    <div class="sec-kicker">Gallery</div>
     <h2 class="sec-title">갤러리</h2>
     <p class="sec-sub">2027년 3월 5일 스튜디오 촬영 후 사진이 채워질 자리예요</p>
     <div class="gallery-grid">
       <div class="gallery-card wide" onclick="openLightbox('assets/couple-hero.png', '김승현 ♥ 조민주 메인 일러스트')">
-        <img src="assets/couple-hero.png" alt="메인 일러스트">
+        <img src="assets/couple-hero.png" alt="메인 일러스트" loading="lazy">
         <div class="gallery-note">탭하면 크게 볼 수 있어요</div>
       </div>
       <div class="gallery-card">
@@ -880,6 +998,7 @@
 
   <!-- Location -->
   <section class="white" id="location">
+    <div class="sec-kicker">Location</div>
     <h2 class="sec-title">오시는 길</h2>
     <div class="venue-name">JS웨딩컨벤션</div>
     <div class="venue-hall">3층 (홀 명칭 추후 확인)</div>
@@ -912,56 +1031,127 @@
     </div>
   </section>
 
-  <!-- Gwangju Food Map -->
+  <!-- Gwangju Food Map (compact summary → foodmap.html) -->
   <section id="foodmap">
-    <div style="text-align:center;">
-      <span class="map-badge">예시 목록 · 추후 승현 &amp; 민주 픽으로 수정</span>
-    </div>
-    <h2 class="sec-title">광주 맛집 &amp; 나들이 지도</h2>
-    <p class="sec-sub">멀리서 와주신 분들, 예식 전후 광주 맛있게 즐기고 가세요!</p>
-
-    <div class="filter-strip" id="filterStrip">
-      <button class="chip active" data-area="all">전체</button>
-      <button class="chip" data-area="상무지구">상무지구</button>
-      <button class="chip" data-area="유스퀘어">유스퀘어</button>
-      <button class="chip" data-area="용봉동">용봉동</button>
-      <button class="chip" data-area="동명·양림">동명·양림</button>
+    <div class="fm-head">
+      <div class="sec-kicker">Gwangju Food Map</div>
+      <h2 class="sec-title">광주 찐맛집 지도</h2>
+      <span class="map-badge">승현의 카카오맵 광주 찐맛집 124곳</span>
+      <p class="sec-sub">승현이 실제로 다니며 저장해 둔 카카오맵 <strong>맛집</strong> 폴더에서<br>광주 5개 구 + 담양·근교만 추려 담았어요</p>
     </div>
 
-    <div class="gwangju-svg-box">
-      <svg viewBox="0 0 360 225" xmlns="http://www.w3.org/2000/svg" aria-label="광주 권역별 맛집 지도">
-        <rect width="360" height="225" fill="#F1F4EE"/>
-        <!-- Subtle river & roads -->
-        <path d="M 0 118 Q 95 104, 175 112 T 360 94" fill="none" stroke="#CFE0E8" stroke-width="11" stroke-linecap="round"/>
-        <path d="M 38 190 L 145 140 L 235 96 L 330 62" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
-        <path d="M 75 30 L 155 112 L 265 186" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
-        <path d="M 96 168 L 195 45" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-dasharray="5 5"/>
+    <div class="fm-map-box">
+      <svg viewBox="0 0 360 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="광주 권역별 찐맛집 분포 지도">
+        <rect width="360" height="220" fill="#F1F4EE"/>
+        <!-- river & roads -->
+        <path d="M 0 150 Q 95 136, 175 142 T 360 122" fill="none" stroke="#D8E6EC" stroke-width="10" stroke-linecap="round"/>
+        <path d="M 30 206 L 140 150 L 235 104 L 338 60" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" opacity="0.85"/>
+        <path d="M 70 26 L 150 110 L 262 196" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" opacity="0.85"/>
+        <path d="M 92 178 L 196 44" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="5 5" opacity="0.85"/>
 
-        <!-- Area labels -->
-        <text x="58" y="168" font-size="10.5" fill="#7D8877" font-weight="600">상무지구</text>
-        <text x="150" y="122" font-size="10.5" fill="#7D8877" font-weight="600">유스퀘어</text>
-        <text x="198" y="54" font-size="10.5" fill="#7D8877" font-weight="600">용봉동</text>
-        <text x="276" y="166" font-size="10.5" fill="#7D8877" font-weight="600">동명·양림</text>
-
-        <!-- Venue marker -->
-        <g class="spot-pin" onclick="document.getElementById('location').scrollIntoView({behavior:'smooth'})">
-          <circle cx="64" cy="144" r="14" fill="#6B2737" opacity="0.18"/>
-          <circle cx="64" cy="144" r="8.5" fill="#6B2737" stroke="#FFFFFF" stroke-width="2"/>
-          <text x="64" y="147.5" text-anchor="middle" font-size="8.5" fill="#FFFFFF" font-weight="700">♥</text>
-          <rect x="26" y="114" width="76" height="19" rx="9" fill="#6B2737"/>
-          <text x="64" y="127" text-anchor="middle" font-size="9.5" fill="#FFFFFF" font-weight="600">JS웨딩컨벤션</text>
+        <!-- 담양·근교 -->
+        <g>
+          <circle cx="298" cy="42" r="19" fill="#5E7054" fill-opacity="0.13" stroke="#5E7054" stroke-opacity="0.35"/>
+          <text x="298" y="47" text-anchor="middle" class="fm-area-num">19</text>
+          <text x="298" y="72" text-anchor="middle" class="fm-area-label">담양·근교</text>
         </g>
-
-        <!-- Restaurant pins container -->
-        <g id="svgPins"></g>
+        <!-- 용봉·운암·북구 -->
+        <g>
+          <circle cx="170" cy="52" r="27" fill="#5E7054" fill-opacity="0.13" stroke="#5E7054" stroke-opacity="0.35"/>
+          <text x="170" y="58" text-anchor="middle" class="fm-area-num" style="font-size:19px">46</text>
+          <text x="170" y="92" text-anchor="middle" class="fm-area-label">용봉·운암·북구</text>
+        </g>
+        <!-- 상무·서구 -->
+        <g>
+          <circle cx="76" cy="112" r="19" fill="#6B2737" fill-opacity="0.10" stroke="#6B2737" stroke-opacity="0.35"/>
+          <text x="76" y="117" text-anchor="middle" class="fm-area-num" style="fill:#6B2737">19</text>
+          <text x="76" y="142" text-anchor="middle" class="fm-area-label">상무·서구</text>
+        </g>
+        <!-- 동명·충장·동구 -->
+        <g>
+          <circle cx="272" cy="108" r="19" fill="#5E7054" fill-opacity="0.13" stroke="#5E7054" stroke-opacity="0.35"/>
+          <text x="272" y="113" text-anchor="middle" class="fm-area-num">18</text>
+          <text x="272" y="138" text-anchor="middle" class="fm-area-label">동명·충장·동구</text>
+        </g>
+        <!-- 수완·광산 -->
+        <g>
+          <circle cx="52" cy="176" r="18.5" fill="#5E7054" fill-opacity="0.13" stroke="#5E7054" stroke-opacity="0.35"/>
+          <text x="52" y="181" text-anchor="middle" class="fm-area-num">17</text>
+          <text x="52" y="205" text-anchor="middle" class="fm-area-label">수완·광산</text>
+        </g>
+        <!-- 남구 -->
+        <g>
+          <circle cx="172" cy="170" r="15.5" fill="#5E7054" fill-opacity="0.13" stroke="#5E7054" stroke-opacity="0.35"/>
+          <text x="172" y="175" text-anchor="middle" class="fm-area-num" style="font-size:14px">5</text>
+          <text x="172" y="195" text-anchor="middle" class="fm-area-label">남구</text>
+        </g>
+        <!-- venue marker -->
+        <g>
+          <circle cx="110" cy="128" r="11" fill="#6B2737" opacity="0.16"/>
+          <circle cx="110" cy="128" r="6" fill="#6B2737" stroke="#FFFFFF" stroke-width="1.8"/>
+          <rect x="120" y="119" width="78" height="18" rx="9" fill="#6B2737"/>
+          <text x="159" y="131.5" text-anchor="middle" class="fm-venue-label">JS웨딩컨벤션 ♥</text>
+        </g>
       </svg>
     </div>
 
-    <div class="spot-list" id="spotList"></div>
+    <div class="fm-legend">
+      <span>상무·서구<b>19</b></span>
+      <span>용봉·운암·북구<b>46</b></span>
+      <span>동명·충장·동구<b>18</b></span>
+      <span>수완·광산<b>17</b></span>
+      <span>남구<b>5</b></span>
+      <span>담양·근교<b>19</b></span>
+    </div>
+
+    <div class="fm-picks-head">
+      <span class="t">메모가 붙은 찐픽</span>
+      <span class="n">승현 직접 메모 · 6곳</span>
+    </div>
+    <div class="fm-picks">
+      <a class="fm-pick" href="foodmap.html#s-담양애꽃">
+        <span class="nm">담양애꽃</span>
+        <span class="ar">담양·근교</span>
+        <span class="memo">최애</span>
+      </a>
+      <a class="fm-pick" href="foodmap.html#s-홍스시-운암점">
+        <span class="nm">홍스시 운암점</span>
+        <span class="ar">용봉·운암·북구</span>
+        <span class="memo">오래걸림 맛집</span>
+      </a>
+      <a class="fm-pick" href="foodmap.html#s-기밀">
+        <span class="nm">기밀</span>
+        <span class="ar">용봉·운암·북구</span>
+        <span class="memo">찐맛집</span>
+      </a>
+      <a class="fm-pick" href="foodmap.html#s-해남성내식당">
+        <span class="nm">해남성내식당</span>
+        <span class="ar">남구</span>
+        <span class="memo">된장샤브</span>
+      </a>
+      <a class="fm-pick" href="foodmap.html#s-보배가든">
+        <span class="nm">보배가든</span>
+        <span class="ar">담양·근교</span>
+        <span class="memo">떡갈비</span>
+      </a>
+      <a class="fm-pick" href="foodmap.html#s-다다-전대점">
+        <span class="nm">다다 전대점</span>
+        <span class="ar">용봉·운암·북구</span>
+        <span class="memo">세트 c 크런치맛보기</span>
+      </a>
+    </div>
+
+    <a class="fm-cta" href="foodmap.html">광주 찐맛집 전체 보기 (124곳) <span class="arrow">→</span></a>
+
+    <div class="fm-link-row">
+      <a href="https://kko.to/vYngRodVkV" target="_blank" rel="noopener">카카오맵 ‘맛집’ 그룹으로 열기 ↗</a>
+    </div>
+    <p class="fm-note">검색·지역 필터로 124곳을 한눈에 볼 수 있어요.<br>전체 목록은 별도 페이지에서 가볍게 열립니다.</p>
   </section>
 
   <!-- Accounts -->
   <section class="white" id="account">
+    <div class="sec-kicker">With Love</div>
     <h2 class="sec-title">마음 전하실 곳</h2>
     <p class="sec-sub">전해주시는 따뜻한 축하의 마음을 오래도록 간직하겠습니다.</p>
 
@@ -1002,6 +1192,7 @@
 
   <!-- RSVP -->
   <section id="rsvp">
+    <div class="sec-kicker">RSVP</div>
     <h2 class="sec-title">참석 여부를 알려주세요</h2>
     <p class="sec-sub">식사 준비에 참고하겠습니다. (실제 배포 시 구글 폼 연동 가능)</p>
 
@@ -1030,15 +1221,13 @@
 
   <!-- QR & Share -->
   <section class="white" id="qr" style="border-bottom:none;">
-    <h2 class="sec-title">종이청첩장용 QR &amp; 공유</h2>
+    <div class="sec-kicker">QR &amp; Share</div>
+    <h2 class="sec-title">모바일 청첩장 공유</h2>
     <div class="qr-box">
-      <div style="font-size:14px; font-weight:600; color:var(--ink);">GitHub Pages 배포 후 실제 QR이 생성돼요</div>
-      <div class="qr-placeholder">
-        <strong>QR 자리</strong>
-        <span>PNG / SVG</span>
-      </div>
-      <div style="font-size:12.5px; color:var(--muted); margin-bottom:14px;">
-        하객이 종이청첩장 QR을 찍으면<br>이 청첩장과 광주 맛집지도가 바로 열립니다.
+      <img class="qr-img" src="assets/qr.png" alt="모바일 청첩장 QR 코드" width="132" height="132" loading="lazy">
+      <div class="qr-cap">모바일 청첩장 &amp; 광주 찐맛집 지도</div>
+      <div class="qr-sub">
+        종이청첩장에 인쇄된 QR과 같은 코드예요.<br>찍으면 이 청첩장과 맛집지도가 바로 열립니다.
       </div>
       <button class="btn sage" onclick="copyCurrentLink()">청첩장 링크 복사</button>
     </div>
@@ -1114,136 +1303,6 @@
   }
   updateCountdown();
   setInterval(updateCountdown, 1000);
-
-  // Sample Gwangju spots (real places from previous visits & verified lookups)
-  const spots = [
-    {
-      id: 1, area: '상무지구', x: 108, y: 152,
-      name: '카페올모',
-      tag: '카페 · 두 사람 추억의 공간',
-      desc: '광주 서구 덕흥2길 9 · 10:00~22:00 · 전용 주차장. 4층 루프탑과 통창 라운지가 좋아 예식 전후 여유롭게 들르기 좋아요.',
-      naver: 'https://map.naver.com/p/search/광주%20카페올모',
-      kakao: 'https://map.kakao.com/link/search/카페올모'
-    },
-    {
-      id: 2, area: '상무지구', x: 96, y: 178,
-      name: '달빛에구운고등어 광주상무점',
-      tag: '한식 · 담백한 식사',
-      desc: '광주 서구 내방로 29 · 화덕 생선구이 전문. 부모님과 함께 가도 호불호 없는 깔끔한 한 끼예요.',
-      naver: 'https://map.naver.com/p/search/달빛에구운고등어%20광주상무점',
-      kakao: 'https://map.kakao.com/link/search/달빛에구운고등어%20광주상무점'
-    },
-    {
-      id: 3, area: '유스퀘어', x: 162, y: 100,
-      name: '서안 유스퀘어점',
-      tag: '터미널 2층 · 이동 동선 추천',
-      desc: '고속버스 타고 오신 분들이 내려서 바로 들르기 편한 위치예요. 실평점도 탄탄한 곳!',
-      naver: 'https://map.naver.com/p/search/서안%20유스퀘어점',
-      kakao: 'https://map.kakao.com/link/search/서안%20유스퀘어점'
-    },
-    {
-      id: 4, area: '용봉동', x: 205, y: 74,
-      name: '화덕으로간고등어 용봉점',
-      tag: '한식 · 무료 주차',
-      desc: '광주 북구 저불로31번길 14-3 · 11:00~21:00 · 주말 브레이크타임 없음. 솥밥 정식이 든든해요.',
-      naver: 'https://map.naver.com/p/search/화덕으로간고등어%20용봉점',
-      kakao: 'https://map.kakao.com/link/search/화덕으로간고등어%20용봉점'
-    },
-    {
-      id: 5, area: '동명·양림', x: 294, y: 120,
-      name: '베네루모',
-      tag: '동명동 양식 · ACC 인근',
-      desc: '동명동 감성 식사 코스. 국립아시아문화전당(ACC) 부설주차장 1시간 무료 지원돼요.',
-      naver: 'https://map.naver.com/p/search/광주%20동명동%20베네루모',
-      kakao: 'https://map.kakao.com/link/search/베네루모'
-    },
-    {
-      id: 6, area: '동명·양림', x: 268, y: 146,
-      name: '메타포 레스토랑',
-      tag: '양림동 데이트 · 나들이 코스',
-      desc: '양림동 근대역사문화마을 산책 후 식사하기 좋은 곳. 이이남스튜디오와 묶어 다녀오셔도 좋아요.',
-      naver: 'https://map.naver.com/p/search/광주%20양림동%20메타포',
-      kakao: 'https://map.kakao.com/link/search/메타포%20레스토랑'
-    }
-  ];
-
-  let activeArea = 'all';
-  let activeSpotId = 1;
-
-  function renderFoodMap() {
-    const filtered = activeArea === 'all' ? spots : spots.filter(s => s.area === activeArea);
-    const svgPins = document.getElementById('svgPins');
-    const list = document.getElementById('spotList');
-    svgPins.innerHTML = '';
-    list.innerHTML = '';
-
-    filtered.forEach(s => {
-      const isAct = s.id === activeSpotId;
-      const ns = 'http://www.w3.org/2000/svg';
-      const g = document.createElementNS(ns, 'g');
-      g.setAttribute('class', 'spot-pin');
-      g.addEventListener('click', () => {
-        activeSpotId = s.id;
-        renderFoodMap();
-        const card = document.getElementById('spot-card-' + s.id);
-        if (card) card.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-      });
-      const c = document.createElementNS(ns, 'circle');
-      c.setAttribute('cx', s.x);
-      c.setAttribute('cy', s.y);
-      c.setAttribute('r', isAct ? '12' : '10');
-      c.setAttribute('fill', isAct ? '#6B2737' : '#5E7054');
-      c.setAttribute('stroke', '#FFFFFF');
-      c.setAttribute('stroke-width', '2');
-      const t = document.createElementNS(ns, 'text');
-      t.setAttribute('x', s.x);
-      t.setAttribute('y', s.y + 4);
-      t.setAttribute('text-anchor', 'middle');
-      t.setAttribute('font-size', '10.5');
-      t.setAttribute('font-weight', '700');
-      t.setAttribute('fill', '#FFFFFF');
-      t.textContent = s.id;
-      g.appendChild(c);
-      g.appendChild(t);
-      svgPins.appendChild(g);
-
-      const card = document.createElement('div');
-      card.className = 'spot-card' + (isAct ? ' active' : '');
-      card.id = 'spot-card-' + s.id;
-      card.addEventListener('click', () => {
-        activeSpotId = s.id;
-        renderFoodMap();
-      });
-      card.innerHTML = `
-        <div class="spot-top">
-          <div class="spot-num">${s.id}</div>
-          <div>
-            <div class="spot-title">${s.name}</div>
-            <div class="spot-meta">${s.area} · ${s.tag}</div>
-          </div>
-        </div>
-        <div class="spot-desc">${s.desc}</div>
-        <div class="spot-links">
-          <a class="btn sm" href="${s.naver}" target="_blank" rel="noopener" onclick="event.stopPropagation()">네이버지도</a>
-          <a class="btn sm" href="${s.kakao}" target="_blank" rel="noopener" onclick="event.stopPropagation()">카카오맵</a>
-        </div>
-      `;
-      list.appendChild(card);
-    });
-  }
-
-  document.querySelectorAll('#filterStrip .chip').forEach(btn => {
-    btn.addEventListener('click', () => {
-      document.querySelectorAll('#filterStrip .chip').forEach(c => c.classList.remove('active'));
-      btn.classList.add('active');
-      activeArea = btn.dataset.area;
-      const first = activeArea === 'all' ? spots[0] : spots.find(s => s.area === activeArea);
-      if (first) activeSpotId = first.id;
-      renderFoodMap();
-    });
-  });
-
-  renderFoodMap();
 
   // Accordion
   function toggleAcc(id) {
